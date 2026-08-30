@@ -1,0 +1,163 @@
+# Settings
+
+CyberFeeds provides extensive configuration options accessible through the Settings panel.
+
+---
+
+## Settings Categories
+
+### General
+| Setting | Description |
+|---|---|
+| **Theme** | Dark, Light, Dracula, Nord, Hacker, Monokai, Default |
+| **Layout** | 3-panel, 2-panel, 1-panel, horizontal-split |
+| **Language** | English, Spanish |
+| **Polling interval** | Minutes between feed refresh (default: 15) |
+| **Auto-start with Windows** | Launch at sign-in |
+| **Start minimized** | Start in system tray |
+| **Minimize to tray** | Minimize sends to tray |
+| **Auto-update** | Check for updates automatically |
+| **Custom browser path** | External browser executable |
+| **Unread only** | Show only unread articles by default |
+| **Compact article list** | Dense list view |
+| **Show article thumbnails** | Thumbnails in article list |
+| **Instant search** | Search while typing |
+
+---
+
+### Reading
+| Setting | Description |
+|---|---|
+| **Font size** | Reader text size |
+| **Line height** | Spacing between lines |
+| **Max width** | Maximum content width |
+| **Reading theme** | Sepia, dark, light |
+| **Sidebar font size** | Sidebar text size |
+| **List font size** | Article list text size |
+
+---
+
+### Polling
+| Setting | Description |
+|---|---|
+| **Polling enabled** | Enable background polling |
+| **Polling interval** | Minutes between refresh cycles |
+| **Fetch on startup** | Fetch articles when app launches |
+| **Fetch on startup delay** | Delay before first fetch |
+| **Poll only when unfocused** | Reduce resource usage when active |
+| **Auto-fetch full content** | Extract full article text |
+
+---
+
+### Notifications
+| Setting | Description |
+|---|---|
+| **Enable notifications** | Master notification toggle |
+| **Position** | Screen corner |
+| **Monitor** | Target monitor |
+| **Duration** | Display duration |
+| **Sound enabled** | Play sound with notifications |
+| **Custom sound path** | Custom sound file |
+| **Max stack count** | Maximum simultaneous notifications |
+| **Margins X/Y** | Offset from screen edge |
+| **Max width/height** | Notification size limits |
+| **Feed filters** | Muted feeds |
+| **Keyword filters** | Watch keywords |
+| **Snooze duration** | Default snooze time |
+| **Open behavior** | Open in browser or app |
+| **Show thumbnails** | Include thumbnails |
+| **Preload images** | Load images in notification |
+| **Disable on fullscreen** | Suppress during fullscreen |
+| **Close on view in app** | Auto-dismiss when opened |
+
+---
+
+### Data
+| Setting | Description |
+|---|---|
+| **Cleanup read articles** | Delete read articles after N days |
+| **Auto-cleanup on startup** | Run cleanup when app launches |
+| **Import OPML** | Import feeds from OPML file |
+| **Export OPML** | Export feeds to OPML file |
+| **Backup** | Create full backup |
+| **Restore** | Restore from backup |
+
+---
+
+### Hotkeys
+| Setting | Default | Description |
+|---|---|---|
+| **Show/Hide** | Alt+Shift+S | Toggle main window |
+| **Notifications** | Disabled | Toggle notification panel |
+| **Settings** | Disabled | Open settings |
+| **Fetch Now** | Disabled | Refresh all feeds |
+
+---
+
+## Themes
+
+### Available Themes
+| Theme | Description |
+|---|---|
+| **Dark** | Default dark theme |
+| **Light** | Light color scheme |
+| **Dracula** | Dracula color palette |
+| **Nord** | Nord color palette |
+| **Hacker** | Matrix-style green on black |
+| **Monokai** | Monokai color palette |
+| **Default** | System default |
+
+### Theme Application
+- Themes apply immediately
+- All UI elements update
+- Custom CSS variables per theme
+- Reading theme independent of UI theme
+
+---
+
+## Data Management
+
+### Backup
+Create a full backup of your data:
+1. Go to Settings → Data → **Backup**
+2. Choose save location
+3. Backup includes: feeds, articles, settings
+
+### Restore
+Restore from a backup:
+1. Go to Settings → Data → **Restore**
+2. Select backup file
+3. App restarts with restored data
+
+### OPML Import/Export
+| Action | Description |
+|---|---|
+| **Import OPML** | Add feeds from another reader |
+| **Export OPML** | Export feeds for backup/transfer |
+
+### Cleanup
+| Setting | Description |
+|---|---|
+| **Cleanup read articles** | Auto-delete read articles after N days |
+| **Auto-cleanup on startup** | Run cleanup on launch |
+
+---
+
+## Custom Browser
+
+Configure a custom browser for opening articles:
+1. Go to Settings → General
+2. Set **Custom browser path**
+3. Articles open in your preferred browser
+
+---
+
+## Window State
+
+CyberFeeds remembers window state:
+- Window position and size
+- Panel sizes and splitter positions
+- Sidebar collapsed state
+- Last selected feed and article
+
+State is saved automatically and restored on next launch.
