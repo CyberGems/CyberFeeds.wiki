@@ -48,6 +48,64 @@ CyberFeeds natively supports Reddit feeds:
 
 ---
 
+## YouTube Channels
+
+CyberFeeds supports YouTube channel subscriptions. Since YouTube doesn't expose RSS feeds directly, here are several methods to find a channel's feed URL.
+
+### Method 1: Browser Extension (Recommended)
+
+Install a browser extension that extracts RSS URLs from YouTube channels:
+
+| Browser | Extension | Link |
+|---|---|---|
+| Firefox | want-my-rss | https://github.com/Reeywhaar/want-my-rss |
+| Chrome | RSSHub Radar | Chrome Web Store |
+| Chrome | YouTube RSS | Chrome Web Store |
+
+**How to use:**
+1. Install the extension
+2. Navigate to the YouTube channel's main page (not a video)
+3. Click the extension icon to copy the RSS URL
+4. Paste into CyberFeeds' Add Feed dialog
+
+### Method 2: Manual Channel ID
+
+If you know the channel ID, construct the URL directly:
+
+```
+https://www.youtube.com/feeds/videos.xml?channel_id=UC...
+```
+
+**How to find the channel ID:**
+- Go to the channel's main page
+- View page source (Ctrl+U)
+- Search for `"channel_id"` or `"rssUrl"`
+- Copy the value starting with `UC...`
+
+### Method 3: Third-Party Services
+
+Use online services that convert YouTube channels to RSS:
+
+| Service | Description |
+|---|---|
+| RSS-Bridge | Self-hosted or public instances |
+| Invidious | Privacy-focused YouTube frontend with RSS support |
+| RSSHub | Community-maintained RSS generator |
+
+### Method 4: Page Source
+
+1. Go to the YouTube channel's main page
+2. Open page source (Ctrl+U or Right-click → View Page Source)
+3. Search for `"channel_id"` or `"externalId"`
+4. Copy the channel ID (starts with `UC...`)
+5. Construct the URL: `https://www.youtube.com/feeds/videos.xml?channel_id=YOUR_CHANNEL_ID`
+
+---
+
+> **Tip:** Always use the channel's main page (e.g., `youtube.com/@channelname`), not a video page, when looking for RSS feeds.
+
+---
+
 ## Feed Organization
 
 ### Folders
