@@ -10,7 +10,7 @@ General questions about CyberFeeds features, configuration, and troubleshooting.
 CyberFeeds is a free, open-source RSS/Atom feed reader for Windows. It allows you to subscribe to feeds, read articles, manage your reading flow, and get notifications for new articles.
 
 ### Is CyberFeeds free?
-Yes. CyberFeeds is completely free and open source under the GPLv3 license. There are no paid features, ads, or tracking.
+Yes. CyberFeeds is completely free and open source under the GPLv3 license. There are no paid features, ads, or tracking. You can help keep it free [here](https://github.com/CyberGems/CyberFeeds#-donate).
 
 ### What platforms are supported?
 CyberFeeds is built with Electron and primarily targets Windows. macOS and Linux builds are possible but the primary focus is Windows.
