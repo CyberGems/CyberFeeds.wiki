@@ -12,4 +12,4 @@
 
 ---
 
-[Changelog](https://github.com/CyberGems/CyberFeeds/releases) · [Donate](https://github.com/CyberGems/CyberFeeds#-donate) · [GitHub](https://github.com/CyberGems/CyberFeeds)
+[Changelog](https://github.com/CyberGems/CyberFeeds/releases) · [Donate](https://github.com/CyberGems/CyberFeeds#%EF%B8%8F-donate) · [GitHub](https://github.com/CyberGems/CyberFeeds)
