@@ -30,6 +30,9 @@ Yes. CyberFeeds stores all data locally and can read cached articles offline. On
 ### Can I subscribe to Reddit?
 Yes. Enter `r/subreddit` or `u/username` in the Add Feed dialog. CyberFeeds uses a fallback chain (RSS → JSON API) for reliable Reddit integration.
 
+### Can I subscribe to YouTube channels?
+Yes. Paste any YouTube channel or playlist URL (e.g., `youtube.com/@ChannelName`) into the Add Feed dialog. CyberFeeds automatically resolves it to the RSS feed — no browser extensions or manual channel ID lookups needed. See [YouTube Channels](YouTube) for details.
+
 ### How do I import feeds from another reader?
 1. Export an OPML file from your old reader
 2. In CyberFeeds: Settings → Data → Import OPML
@@ -84,13 +87,12 @@ By default, notifications are suppressed during fullscreen applications (games, 
 ## Customization
 
 ### What themes are available?
-- Dark (default)
-- Light
-- Dracula
-- Nord
-- Hacker (green on black)
-- Monokai
-- Default
+- CyberFeeds (default)
+- White
+- Purple
+- Blue
+- Gray
+- Yellow
 
 ### Can I change the layout?
 Yes. Choose from 3-panel, 2-panel, 1-panel, or horizontal-split layouts in Settings.

@@ -9,7 +9,7 @@ CyberFeeds provides extensive configuration options accessible through the Setti
 ### General
 | Setting | Description |
 |---|---|
-| **Theme** | Dark, Light, Dracula, Nord, Hacker, Monokai, Default |
+| **Theme** | CyberFeeds, White, Purple, Blue, Gray, Yellow |
 | **Layout** | 3-panel, 2-panel, 1-panel, horizontal-split |
 | **Language** | English, Spanish |
 | **Polling interval** | Minutes between feed refresh (default: 15) |

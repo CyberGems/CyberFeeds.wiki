@@ -3,6 +3,7 @@
 ### [Home](Home)
 
 - [Feed Management](Feed-Management)
+- [YouTube Channels](YouTube)
 - [Article Management](Article-Management)
 - [Notifications](Notifications)
 - [Settings](Settings)
