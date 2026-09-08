@@ -30,6 +30,15 @@ This guide covers installing CyberFeeds, building from source, and keeping it up
 - Creates Desktop shortcut (optional)
 - Registers file associations (.opml)
 
+### Windows SmartScreen
+
+Windows may show a SmartScreen warning the first time you run the CyberFeeds installer — this is expected until Windows builds enough reputation for the file.
+
+To continue:
+
+1. Click **More info**.
+2. Click **Run anyway**.
+
 ---
 
 ## Building from Source
