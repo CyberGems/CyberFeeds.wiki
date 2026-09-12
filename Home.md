@@ -41,7 +41,7 @@ Here you can learn about the functions and detailed usage of CyberFeeds.
 
 ### Reference
 - [Keyboard Shortcuts](Keyboard-Shortcuts) — Complete shortcut reference
-- [Installation & Setup](Installation-&-Setup) — Install, build, auto-start
+- [Installation & Setup](Installation-and-Setup) — Install, build, auto-start
 - [FAQ](FAQ) — Frequently asked questions
 - [Changelog](https://github.com/CyberGems/CyberFeeds/releases) — Release history
 
