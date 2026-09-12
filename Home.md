@@ -50,9 +50,7 @@ Here you can learn about the functions and detailed usage of CyberFeeds.
 
 ## Share
 
-If 
-CyberFeeds
- is useful to you, help other people discover it:
+If CyberFeeds is useful to you, help other people discover it:
 
 <p align="center">
   <a href="https://twitter.com/intent/tweet?text=CyberFeeds%20%E2%80%94%20free%20%26%20open-source%20desktop%20tool%20for%20Windows&url=https%3A%2F%2Fcybergems.org%2Fapps%2Fcyberfeeds%2F"><img src="https://img.shields.io/badge/Share_on_X-1DA1F2?style=for-the-badge&logo=x&logoColor=white" alt="Share on X" /></a>
