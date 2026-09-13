@@ -50,7 +50,7 @@ CyberFeeds natively supports Reddit feeds:
 
 ## YouTube Channels
 
-CyberFeeds has **first-class YouTube channel support**. You can subscribe to any YouTube channel or playlist simply by pasting its URL — no browser extensions, no manual channel ID lookups, and no third-party services required.
+CyberFeeds has **first-class YouTube channel support**. You can subscribe to any YouTube channel or playlist simply by pasting its URL: no browser extensions, no manual channel ID lookups, and no third-party services required.
 
 ### Supported URL Formats
 

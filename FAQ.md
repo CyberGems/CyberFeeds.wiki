@@ -31,7 +31,7 @@ Yes. CyberFeeds stores all data locally and can read cached articles offline. On
 Yes. Enter `r/subreddit` or `u/username` in the Add Feed dialog. CyberFeeds uses a fallback chain (RSS → JSON API) for reliable Reddit integration.
 
 ### Can I subscribe to YouTube channels?
-Yes. Paste any YouTube channel or playlist URL (e.g., `youtube.com/@ChannelName`) into the Add Feed dialog. CyberFeeds automatically resolves it to the RSS feed — no browser extensions or manual channel ID lookups needed. See [YouTube Channels](YouTube) for details.
+Yes. Paste any YouTube channel or playlist URL (e.g., `youtube.com/@ChannelName`) into the Add Feed dialog. CyberFeeds automatically resolves it to the RSS feed; no browser extensions or manual channel ID lookups needed. See [YouTube Channels](YouTube) for details.
 
 ### How do I import feeds from another reader?
 1. Export an OPML file from your old reader
@@ -124,7 +124,7 @@ No. All data is stored locally in a SQLite database. No data is sent to external
 ## Troubleshooting
 
 ### Windows shows a SmartScreen warning on install
-Expected for new releases until Windows builds enough reputation for the file — see [Installation & Setup](Installation-and-Setup#windows-smartscreen): click **More info**, then **Run anyway**.
+Expected for new releases until Windows builds enough reputation for the file; see [Installation & Setup](Installation-and-Setup#windows-smartscreen): click **More info**, then **Run anyway**.
 
 ### Feeds are not updating
 - Check your internet connection
