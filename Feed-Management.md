@@ -59,6 +59,7 @@ CyberFeeds automatically detects and resolves these YouTube URL formats:
 | Format | Example |
 |---|---|
 | Channel handle | `https://youtube.com/@ChannelName` |
+| Video URL | `https://youtube.com/watch?v=...` or `https://youtu.be/...` |
 | Channel ID | `https://youtube.com/channel/UC...` |
 | Custom URL | `https://youtube.com/c/ChannelName` |
 | Legacy username | `https://youtube.com/user/Username` |
@@ -67,18 +68,20 @@ CyberFeeds automatically detects and resolves these YouTube URL formats:
 
 ### How It Works
 
-1. Paste any YouTube URL into the **Add Feed** dialog
+1. Paste any YouTube channel, video, or playlist URL into the **Add Feed** dialog
 2. CyberFeeds automatically detects it as a YouTube source
-3. It resolves the URL to the canonical RSS feed (`youtube.com/feeds/videos.xml`)
+3. It resolves the URL to the canonical RSS feed (`youtube.com/feeds/videos.xml`) via oEmbed or channel metadata
 4. Videos appear in your feed with thumbnails, titles, and direct watch links
 
 ### Features
 
-- **Automatic feed resolution** — No need to find channel IDs manually
-- **Duplicate elimination** — Videos are deduplicated by their canonical video ID, preventing the same article from appearing multiple times
-- **Direct thumbnails** — Video thumbnails are fetched directly from YouTube's CDN (`ytimg.com`), ensuring reliable image loading
-- **Watch links** — Article links point directly to `youtube.com/watch?v=ID` for one-click viewing
-- **Feed Preview** — Before subscribing, you can preview the channel's videos, title, and article count
+- **Automatic feed resolution**: No need to find channel IDs manually
+- **Duplicate elimination**: Videos are deduplicated by their canonical video ID, preventing duplicate articles
+- **Direct thumbnails**: Video thumbnails are fetched directly from YouTube's CDN (`ytimg.com`), ensuring reliable image loading
+- **Watch links**: Article links point directly to `youtube.com/watch?v=ID` for one-click viewing
+- **Feed Preview**: Before subscribing, you can preview the channel's videos, title, and article count
+
+See the dedicated [YouTube Channels](YouTube) page for more information and troubleshooting Google's daily 404 maintenance windows.
 
 ---
 

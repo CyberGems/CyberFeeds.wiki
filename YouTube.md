@@ -11,6 +11,7 @@ CyberFeeds automatically detects and resolves these YouTube URL formats:
 | Format | Example |
 |---|---|
 | Channel handle | `https://youtube.com/@ChannelName` |
+| Video URL | `https://youtube.com/watch?v=...` or `https://youtu.be/...` |
 | Channel ID | `https://youtube.com/channel/UC...` |
 | Custom URL | `https://youtube.com/c/ChannelName` |
 | Legacy username | `https://youtube.com/user/Username` |
@@ -21,7 +22,7 @@ CyberFeeds automatically detects and resolves these YouTube URL formats:
 
 ## How to Subscribe
 
-1. Copy any YouTube channel or playlist URL
+1. Copy any YouTube channel, video, or playlist URL
 2. Click **Add Feed** in CyberFeeds
 3. Paste the URL
 4. Click **Preview** to see the channel's videos
@@ -31,28 +32,40 @@ CyberFeeds automatically detects and resolves these YouTube URL formats:
 
 ## How It Works
 
-1. **URL Detection** — CyberFeeds recognizes any YouTube URL automatically
-2. **Feed Resolution** — The URL is resolved to the canonical RSS feed (`youtube.com/feeds/videos.xml`)
-3. **GUID Normalization** — Each video gets a canonical GUID based on its video ID, preventing duplicates
-4. **Thumbnail Fetching** — Video thumbnails are loaded directly from YouTube's CDN (`ytimg.com`)
-5. **Link Normalization** — Article links point directly to `youtube.com/watch?v=ID`
+1. **URL Detection**: CyberFeeds recognizes any YouTube URL automatically
+2. **Feed Resolution**: The URL is resolved to the canonical RSS feed (`youtube.com/feeds/videos.xml`) via oEmbed or channel metadata
+3. **GUID Normalization**: Each video gets a canonical GUID based on its video ID, preventing duplicates
+4. **Thumbnail Fetching**: Video thumbnails are loaded directly from YouTube's CDN (`ytimg.com`)
+5. **Link Normalization**: Article links point directly to `youtube.com/watch?v=ID`
 
 ---
 
 ## Features
 
-- **Zero setup** — Paste any YouTube URL and subscribe
-- **Duplicate elimination** — Videos are deduplicated by their canonical video ID
-- **Direct thumbnails** — Reliable thumbnail loading from YouTube's CDN
-- **Watch links** — One-click to open videos on YouTube
-- **Feed Preview** — Preview videos, title, and article count before subscribing
-- **Playlists** — Subscribe to any YouTube playlist the same way as channels
+- **Zero setup**: Paste any YouTube channel or video URL and subscribe
+- **Duplicate elimination**: Videos are deduplicated by their canonical video ID
+- **Direct thumbnails**: Reliable thumbnail loading from YouTube's CDN
+- **Watch links**: One-click to open videos on YouTube
+- **Feed Preview**: Preview videos, title, and article count before subscribing
+- **Playlists**: Subscribe to any YouTube playlist the same way as channels
+
+---
+
+## Troubleshooting & Known Limitations
+
+### YouTube RSS 404 Errors (Daily Maintenance Window)
+Google's backend infrastructure serving YouTube RSS feeds (`https://www.youtube.com/feeds/videos.xml`) experiences a daily recurring service window, typically between **05:00 and 08:00 UTC**. During this window, YouTube's servers return **HTTP 404 (Not Found)** for all channel RSS feeds across the entire platform, even for verified channels and direct XML links.
+
+If you attempt to add or refresh a YouTube feed during this time:
+- CyberFeeds will report that YouTube RSS servers are temporarily unavailable (HTTP 404).
+- This is an external Google service interruption, not an issue with CyberFeeds or your feed URL.
+- Once Google completes its backend synchronization, feeds automatically resume updating normally without requiring re-subscription.
 
 ---
 
 ## Tips
 
-- Use the channel's main page URL (e.g., `youtube.com/@channelname`) for best results
-- Playlist subscriptions work the same way as channel subscriptions
-- If a channel has a custom URL (`/c/`), CyberFeeds will still resolve it correctly
-- Legacy `/user/` URLs are also supported
+- You can paste a channel URL, a handle (`@channelname`), or even a direct video URL from the channel.
+- Playlist subscriptions work the same way as channel subscriptions.
+- If a channel has a custom URL (`/c/`), CyberFeeds will still resolve it correctly.
+- Legacy `/user/` URLs are also supported.

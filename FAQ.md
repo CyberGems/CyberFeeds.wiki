@@ -132,6 +132,9 @@ Expected for new releases until Windows builds enough reputation for the file; s
 - Try manual refresh (R)
 - Run Feed Doctor on the feed
 
+### YouTube feeds fail with HTTP 404
+Google's backend servers for YouTube RSS feeds (`https://www.youtube.com/feeds/videos.xml`) experience a daily recurring maintenance window, typically between **05:00 and 08:00 UTC**. During this window, YouTube returns HTTP 404 (Not Found) for all channel feeds across the entire platform. If you encounter this error, try again outside this time window. CyberFeeds will automatically resume syncing once YouTube's service is back online.
+
 ### Notifications don't appear
 - Check if notifications are enabled in Settings
 - Verify the feed is not muted
