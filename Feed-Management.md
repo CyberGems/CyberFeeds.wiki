@@ -1,6 +1,6 @@
 # Feed Management
 
-CyberFeeds supports universal feed subscription with automatic discovery, Reddit integration, and OPML import/export.
+CyberFeeds supports universal feed subscription with automatic discovery, Reddit and YouTube integration, and OPML import/export.
 
 ---
 
@@ -71,13 +71,14 @@ CyberFeeds automatically detects and resolves these YouTube URL formats:
 1. Paste any YouTube channel, video, or playlist URL into the **Add Feed** dialog
 2. CyberFeeds automatically detects it as a YouTube source
 3. It resolves the URL to the canonical RSS feed (`youtube.com/feeds/videos.xml`) via oEmbed or channel metadata
-4. Videos appear in your feed with thumbnails, titles, and direct watch links
+4. Videos appear in your feed with thumbnails, titles, play controls, and direct watch links
 
 ### Features
 
 - **Automatic feed resolution**: No need to find channel IDs manually
 - **Duplicate elimination**: Videos are deduplicated by their canonical video ID, preventing duplicate articles
 - **Direct thumbnails**: Video thumbnails are fetched directly from YouTube's CDN (`ytimg.com`), ensuring reliable image loading
+- **In-app playback**: Play a video in the article viewer, or open the original YouTube page
 - **Watch links**: Article links point directly to `youtube.com/watch?v=ID` for one-click viewing
 - **Feed Preview**: Before subscribing, you can preview the channel's videos, title, and article count
 
@@ -91,7 +92,6 @@ See the dedicated [YouTube Channels](YouTube) page for more information and trou
 Organize feeds into folders:
 - Create folders via **Add Folder**
 - Drag feeds into folders
-- Nested folders supported
 - Folder expand/collapse in sidebar
 
 ### Feed List
@@ -158,19 +158,19 @@ CyberFeeds polls feeds in the background:
 
 ---
 
-## Feed Doctor
+## Feeds Doctor
 
-The Feed Doctor diagnoses feed issues:
+Feeds Doctor diagnoses feed issues:
 - Detects broken feeds
 - Identifies redirect issues
 - Checks SSL certificate problems
-- Suggests alternative URLs
+- Shows the latest error returned by a feed
 
-### Using Feed Doctor
-1. Right-click a feed → **Feed Doctor**
-2. The diagnostic runs automatically
+### Using Feeds Doctor
+1. Open **Feeds Doctor** from the sidebar or Settings → Maintenance
+2. Click **Start scan** to test all subscribed feeds
 3. Results show any issues found
-4. Options to fix or re-subscribe
+4. Delete a feed directly from an error result if it is no longer wanted
 
 ---
 

@@ -1,6 +1,6 @@
 # Notifications
 
-CyberFeeds features a custom notification window that alerts you to new articles with batching, keyword filtering, and snooze functionality.
+CyberFeeds features a custom notification window that alerts you to new articles with batching, keyword filtering, snooze, and notification history.
 
 ---
 
@@ -29,6 +29,7 @@ Each notification shows:
 - Article title
 - Publication time
 - Thumbnail (if available)
+- Multi-line notification description
 - Action buttons
 
 ### Action Buttons
@@ -51,6 +52,7 @@ Each notification shows:
 | **Monitor** | Target monitor |
 | **Duration** | How long notifications stay visible |
 | **Max stack** | Maximum simultaneous notifications |
+| **Display mode** | Automatic, detailed, or compact cards |
 | **Sound** | Play sound with notifications |
 | **Custom sound** | Custom notification sound file |
 | **Margins X/Y** | Offset from screen edge |
@@ -63,6 +65,8 @@ Each notification shows:
 | **Open behavior** | Open in browser or app |
 | **Show thumbnails** | Include article thumbnail |
 | **Preload images** | Load thumbnails in notification |
+| **Close on view in app** | Dismiss all cards when opening an article in CyberFeeds |
+| **History limit** | Maximum stored history items, or Unlimited |
 
 ---
 
@@ -132,15 +136,18 @@ Temporarily suppress all notifications:
 ### History Panel
 View past notifications:
 - Access via the Notification History panel
-- Shows dismissed notifications
-- Grouped by feed and time
+- Shows recent notification entries with feed icons and thumbnails when available
+- The top-bar badge tracks entries added since the history was last opened
 - Clear history option
 
 ### History Settings
 | Setting | Description |
 |---|---|
-| **Retention** | How long to keep notification history |
-| **Max items** | Maximum notifications to store |
+| **Max items** | Maximum notifications to store, default 1000 |
+| **Unlimited** | Set the limit to Unlimited to keep all history items |
+
+### Tray History
+The system-tray menu includes a **Recent notifications** submenu. Select an item to open its article, or choose **View all notifications** to open the full history panel.
 
 ---
 
@@ -189,12 +196,12 @@ Replace with your own sound file:
 ### Available Positions
 | Position | Description |
 |---|---|
-| **Top-right** | Default |
+| **Bottom-left** | Default |
 | **Top-left** | Top-left corner |
-| **Bottom-right** | Above taskbar |
-| **Bottom-left** | Bottom-left corner |
-| **Center-right** | Right side, centered |
-| **Center-left** | Left side, centered |
+| **Top-center** | Centered along the top edge |
+| **Top-right** | Top-right corner |
+| **Bottom-center** | Centered above the taskbar |
+| **Bottom-right** | Above the taskbar |
 
 ### Multi-Monitor
 - Select target monitor for notifications

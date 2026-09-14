@@ -34,6 +34,7 @@ CyberFeeds provides extensive configuration options accessible through the Setti
 | **Reading theme** | Sepia, dark, light |
 | **Sidebar font size** | Sidebar text size |
 | **List font size** | Article list text size |
+| **Floating text selection toolbar** | Show Search, Copy, and Translate actions when selecting article text |
 
 ---
 
@@ -69,6 +70,8 @@ CyberFeeds provides extensive configuration options accessible through the Setti
 | **Preload images** | Load images in notification |
 | **Disable on fullscreen** | Suppress during fullscreen |
 | **Close on view in app** | Auto-dismiss when opened |
+| **Display mode** | Automatic, detailed, or compact notification cards |
+| **Notification history limit** | Maximum stored history items, or Unlimited |
 
 ---
 
@@ -79,7 +82,7 @@ CyberFeeds provides extensive configuration options accessible through the Setti
 | **Auto-cleanup on startup** | Run cleanup when app launches |
 | **Import OPML** | Import feeds from OPML file |
 | **Export OPML** | Export feeds to OPML file |
-| **Backup** | Create full backup |
+| **Backup** | Create a JSON backup of settings, folders, feeds, and starred articles |
 | **Restore** | Restore from backup |
 
 ---
@@ -99,13 +102,12 @@ CyberFeeds provides extensive configuration options accessible through the Setti
 ### Available Themes
 | Theme | Description |
 |---|---|
-| **Dark** | Default dark theme |
-| **Light** | Light color scheme |
-| **Dracula** | Dracula color palette |
-| **Nord** | Nord color palette |
-| **Hacker** | Matrix-style green on black |
-| **Monokai** | Monokai color palette |
-| **Default** | System default |
+| **CyberFeeds** | Default dark theme |
+| **Gray** | Grayscale dark theme |
+| **White** | Light color scheme |
+| **Purple** | Dracula color palette |
+| **Blue** | Nord color palette |
+| **Yellow** | Monokai color palette |
 
 ### Theme Application
 - Themes apply immediately

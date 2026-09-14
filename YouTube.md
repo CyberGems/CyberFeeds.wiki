@@ -1,6 +1,6 @@
 # YouTube Channels
 
-CyberFeeds has **first-class YouTube channel support**. You can subscribe to any YouTube channel or playlist simply by pasting its URL: no browser extensions, no manual channel ID lookups, and no third-party services required.
+CyberFeeds has **first-class YouTube support**. You can subscribe to any YouTube channel, playlist, or video simply by pasting its URL: no browser extensions, no manual channel ID lookups, and no third-party services required.
 
 ---
 
@@ -28,6 +28,8 @@ CyberFeeds automatically detects and resolves these YouTube URL formats:
 4. Click **Preview** to see the channel's videos
 5. Click **Subscribe**
 
+YouTube articles include a **Play video** control in the reader. Use it to watch the video inside CyberFeeds, or use **Watch on YouTube** to open the original page in your browser.
+
 ---
 
 ## How It Works
@@ -37,6 +39,7 @@ CyberFeeds automatically detects and resolves these YouTube URL formats:
 3. **GUID Normalization**: Each video gets a canonical GUID based on its video ID, preventing duplicates
 4. **Thumbnail Fetching**: Video thumbnails are loaded directly from YouTube's CDN (`ytimg.com`)
 5. **Link Normalization**: Article links point directly to `youtube.com/watch?v=ID`
+6. **In-App Playback**: Video articles can be played in an embedded reader player without leaving CyberFeeds
 
 ---
 
@@ -45,6 +48,7 @@ CyberFeeds automatically detects and resolves these YouTube URL formats:
 - **Zero setup**: Paste any YouTube channel or video URL and subscribe
 - **Duplicate elimination**: Videos are deduplicated by their canonical video ID
 - **Direct thumbnails**: Reliable thumbnail loading from YouTube's CDN
+- **In-app playback**: Play supported videos directly in the article viewer
 - **Watch links**: One-click to open videos on YouTube
 - **Feed Preview**: Preview videos, title, and article count before subscribing
 - **Playlists**: Subscribe to any YouTube playlist the same way as channels

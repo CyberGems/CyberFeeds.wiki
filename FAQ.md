@@ -16,7 +16,7 @@ Yes. CyberFeeds is completely free and open source under the GPLv3 license. Ther
 CyberFeeds is built with Electron and primarily targets Windows. macOS and Linux builds are possible but the primary focus is Windows.
 
 ### Does CyberFeeds work offline?
-Yes. CyberFeeds stores all data locally and can read cached articles offline. Only feed fetching requires internet.
+Yes. CyberFeeds stores all data locally and can read cached articles offline. Feed fetching, full-content extraction, translation, and YouTube playback require an internet connection.
 
 ---
 
@@ -31,28 +31,31 @@ Yes. CyberFeeds stores all data locally and can read cached articles offline. On
 Yes. Enter `r/subreddit` or `u/username` in the Add Feed dialog. CyberFeeds uses a fallback chain (RSS → JSON API) for reliable Reddit integration.
 
 ### Can I subscribe to YouTube channels?
-Yes. Paste any YouTube channel or playlist URL (e.g., `youtube.com/@ChannelName`) into the Add Feed dialog. CyberFeeds automatically resolves it to the RSS feed; no browser extensions or manual channel ID lookups needed. See [YouTube Channels](YouTube) for details.
+Yes. Paste a YouTube channel, playlist, or video URL (for example, `youtube.com/@ChannelName`) into the Add Feed dialog. CyberFeeds resolves it to the RSS feed and lets you play video articles inside the reader; no browser extensions or manual channel ID lookups are needed. See [YouTube Channels](YouTube) for details.
 
 ### How do I import feeds from another reader?
 1. Export an OPML file from your old reader
 2. In CyberFeeds: Settings → Data → Import OPML
 3. All feeds and folders are imported
 
-### What is the Feed Doctor?
-The Feed Doctor diagnoses feed issues like broken URLs, redirect problems, and SSL errors. Right-click a feed → Feed Doctor to run diagnostics.
+### What is Feeds Doctor?
+Feeds Doctor diagnoses feed issues like broken URLs, redirect problems, and SSL errors. Open it from the sidebar or Settings → Maintenance, then start a scan.
 
 ### Can I organize feeds into folders?
-Yes. Create folders via Add Folder, then drag feeds into them. Nested folders are supported.
+Yes. Create folders via Add Folder, then drag feeds into them.
 
 ---
 
 ## Articles
 
 ### How does full-content extraction work?
-CyberFeeds fetches the article URL and extracts the main content using a worker thread. This provides clean, readable text even for feeds that only publish summaries.
+CyberFeeds fetches the article URL and extracts the main content using a worker thread. This provides clean, readable text even for feeds that only publish summaries. YouTube articles use their feed metadata and do not need full-page extraction.
+
+### Can I search or translate selected text?
+Yes. Select text in the article viewer to open the floating toolbar, then choose **Search**, **Copy**, or **Translate**. The toolbar can be disabled in Settings → General.
 
 ### Can I star articles for later?
-Yes. Click the star icon or press `S` to star an article. Starred articles are preserved and can be filtered.
+Yes. Click the star icon in the article viewer. Starred articles are preserved and can be filtered.
 
 ### What happens to deleted articles?
 Deleted articles go to trash and stay there for 30 days before auto-purge. You can restore them from trash within that period.
@@ -61,7 +64,7 @@ Deleted articles go to trash and stay there for 30 days before auto-purge. You c
 Right-click a feed → Mark all read. Or use the Mark all read button in the toolbar.
 
 ### Can I search articles?
-Yes. Press `Ctrl+F` to focus search. Search covers article titles, summaries, and full content.
+Yes. Use the search field in the article list. With Instant search enabled, results update while typing; otherwise press Enter to run the search. Search covers article titles, summaries, and full content.
 
 ---
 
@@ -129,8 +132,8 @@ Expected for new releases until Windows builds enough reputation for the file; s
 ### Feeds are not updating
 - Check your internet connection
 - Verify the polling interval in Settings
-- Try manual refresh (R)
-- Run Feed Doctor on the feed
+- Try the Refresh button in the sidebar or top bar
+- Run Feeds Doctor from the sidebar or Settings → Maintenance
 
 ### YouTube feeds fail with HTTP 404
 Google's backend servers for YouTube RSS feeds (`https://www.youtube.com/feeds/videos.xml`) experience a daily recurring maintenance window, typically between **05:00 and 08:00 UTC**. During this window, YouTube returns HTTP 404 (Not Found) for all channel feeds across the entire platform. If you encounter this error, try again outside this time window. CyberFeeds will automatically resume syncing once YouTube's service is back online.
@@ -153,7 +156,7 @@ Google's backend servers for YouTube RSS feeds (`https://www.youtube.com/feeds/v
 
 ### Hotkeys don't work
 - Check for conflicts with other applications
-- Verify hotkeys in Settings → Hotkeys
+- Verify hotkeys in Settings → Keyboard
 - Restart CyberFeeds after changing hotkeys
 
 ---

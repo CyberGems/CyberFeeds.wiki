@@ -45,6 +45,8 @@ Each article shows:
 Click an article to open in the viewer:
 - Full article text with formatting
 - Images and embedded media
+- YouTube video playback inside the viewer when a video article is selected
+- A floating toolbar for searching, copying, or translating selected text
 - Original article link
 - Publication metadata
 
@@ -54,6 +56,17 @@ Clean, distraction-free reading:
 - Configurable line height
 - Maximum content width
 - Reading theme (sepia, dark, light)
+
+### Text Selection
+Select text inside an article to open the floating selection toolbar:
+- **Search**: Search the selected text on Google
+- **Copy**: Copy the selected text to the clipboard
+- **Translate**: Translate the selected text
+
+The toolbar can be enabled or disabled in Settings → General → Floating text selection toolbar.
+
+### YouTube Playback
+YouTube articles show their featured image with a play control. Select **Play video** to watch inside CyberFeeds, or use **Watch on YouTube** to open the original page in your browser.
 
 ### Reading Settings
 | Setting | Description |
@@ -76,7 +89,6 @@ Open articles in your default browser:
 ### Star/Unstar
 Mark important articles:
 - Click the star icon on any article
-- Or press `S` to toggle star
 - Starred articles appear in the Starred filter
 
 ### Starred View
@@ -92,8 +104,7 @@ Filter to show only starred articles:
 ### Mark as Read
 Articles are marked as read when:
 - Opened in the viewer
-- Press `M` to toggle read status
-- Press `N` to mark read and advance to next
+- Use the read/unread action in the article context menu
 
 ### Mark All Read
 Mark all articles in a feed as read:
@@ -138,7 +149,7 @@ Configure automatic cleanup:
 
 ### Instant Search
 Search across all articles:
-- `Ctrl+F` focuses search box
+- Use the search field in the article-list header
 - Results update as you type
 - Searches title, summary, and content
 
@@ -150,18 +161,15 @@ Search across all articles:
 
 ---
 
-## Keyboard Shortcuts
+## Keyboard Navigation
 
 | Shortcut | Action |
 |---|---|
-| **J / K** | Navigate articles down/up |
-| **Enter** | Open selected article |
-| **M** | Toggle read/unread |
-| **S** | Toggle star |
-| **N** | Mark read and advance |
+| **Arrow Down** | Select the next loaded article |
+| **Arrow Up** | Select the previous loaded article |
+| **Home** | Select the first loaded article |
+| **End** | Select the last loaded article |
 | **Delete** | Move to trash |
-| **Ctrl+F** | Focus search |
-| **T** | Open in browser |
 
 ---
 
@@ -171,10 +179,8 @@ Search across all articles:
 Right-click an article for actions:
 | Action | Description |
 |---|---|
-| **Open** | Open in viewer |
-| **Open in browser** | Open in external browser |
-| **Mark read/unread** | Toggle read status |
-| **Star/unstar** | Toggle star |
 | **Copy URL** | Copy article URL to clipboard |
+| **Copy image** | Copy the article thumbnail when available |
+| **Open in browser** | Open the article in the external browser |
+| **Mark all as read** | Mark all visible unread articles as read |
 | **Move to trash** | Delete the article |
-| **Copy image** | Copy article image to clipboard |

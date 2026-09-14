@@ -1,67 +1,35 @@
 # Keyboard Shortcuts
 
-Complete reference for all CyberFeeds keyboard shortcuts.
+Reference for the keyboard controls currently available in CyberFeeds.
 
 ---
 
-## Global Shortcuts
+## Global Hotkeys
 
-These work from any application:
+These can work while CyberFeeds is minimized or another application is active. They are configured in **Settings → Keyboard**.
 
-| Shortcut | Action | Configurable |
+| Default | Action | Status |
 |---|---|---|
-| **Alt+Shift+S** | Toggle main window | Yes |
+| **Alt+Shift+S** | Show or hide CyberFeeds | Enabled by default |
+| **None** | Open the Notifications panel | Optional, assign a shortcut |
+| **None** | Open Settings | Optional, assign a shortcut |
+| **None** | Fetch feeds now | Optional, assign a shortcut |
+
+Each action can be assigned a shortcut and can be switched between **Global** and **App** scope. The default reset keeps only Show / Hide enabled.
 
 ---
 
-## Navigation
+## Article List Navigation
 
-Navigate articles and feeds:
-
-| Shortcut | Action |
-|---|---|
-| **J** | Next article |
-| **K** | Previous article |
-| **↑ / ↓** | Navigate article list |
-| **← / →** | Navigate between panels |
-| **Enter** | Open selected article |
-| **Tab** | Cycle between panels |
-
----
-
-## Article Actions
+When the main article list is active and no modal or panel is open:
 
 | Shortcut | Action |
 |---|---|
-| **M** | Toggle read/unread |
-| **S** | Toggle star |
-| **N** | Mark read and advance to next |
-| **T** | Open article in browser |
-| **Delete** | Move article to trash |
-| **Ctrl+F** | Focus search box |
-| **Escape** | Close panel / clear search |
-
----
-
-## Feed Actions
-
-| Shortcut | Action |
-|---|---|
-| **R** | Refresh all feeds |
-| **Shift+R** | Refresh current feed |
-| **Ctrl+Shift+A** | Add new feed |
-
----
-
-## View
-
-| Shortcut | Action |
-|---|---|
-| **Ctrl+Plus** | Zoom in |
-| **Ctrl+Minus** | Zoom out |
-| **Ctrl+0** | Reset zoom |
-| **F11** | Toggle fullscreen |
-| **Ctrl+B** | Toggle sidebar |
+| **Arrow Down** | Select the next loaded article |
+| **Arrow Up** | Select the previous loaded article |
+| **Home** | Select the first loaded article |
+| **End** | Select the last loaded article currently loaded |
+| **Delete** | Move the selected article to the trash |
 
 ---
 
@@ -69,27 +37,39 @@ Navigate articles and feeds:
 
 | Shortcut | Action |
 |---|---|
-| **Ctrl+F** | Focus search |
-| **Escape** | Clear search |
-| **Enter** | Execute search (if Enter-to-search mode) |
+| **Enter** | Run the search when Instant search is disabled |
+| **Escape** | Clear the article search field |
+
+With **Instant search** enabled, results update as you type. The search field is available in the article-list header.
+
+---
+
+## Article Viewer
+
+| Shortcut | Action |
+|---|---|
+| **Enter** or **Space** | Play a YouTube video when its play control is focused |
+| **Escape** | Close the active panel or dismiss the text-selection toolbar |
+
+The viewer toolbar also provides buttons for font size, starring, sharing, opening in a browser, and fetching full content where applicable.
+
+---
+
+## Forms and Dialogs
+
+| Shortcut | Action |
+|---|---|
+| **Enter** | Run the primary action in Add Feed, Add Folder, Edit Feed, or Edit Folder forms |
+| **Escape** | Close the active dialog or panel |
+| **Backspace** or **Delete** | Clear a shortcut while recording it in Settings → Keyboard |
 
 ---
 
 ## Customizing Hotkeys
 
-### Global Hotkeys
-Global hotkeys can be changed:
-1. Go to Settings → Hotkeys
-2. Click the hotkey field
-3. Press your desired key combination
-4. Save
+1. Open **Settings → Keyboard**.
+2. Click the shortcut field for an action.
+3. Press the desired key or combination.
+4. Toggle **Global** if it should work while CyberFeeds is unfocused.
 
-### Requirements
-- Must include at least one modifier (Alt, Ctrl, Shift)
-- Cannot conflict with system hotkeys
-- Some combinations may be reserved
-
-### App Shortcuts
-Shortcuts within the app:
-- Most are fixed (J/K navigation, etc.)
-- Some can be customized in Settings
+Changes are saved automatically. Conflicts with another configured action are highlighted, and **Reset to Defaults** restores the standard assignments.

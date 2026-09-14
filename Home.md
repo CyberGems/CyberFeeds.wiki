@@ -10,11 +10,11 @@ Here you can learn about the functions and detailed usage of CyberFeeds.
 
 | Feature | Description |
 |---|---|
-| **Feed Management** | RSS, Atom, XML, Reddit integration, YouTube channels, OPML import/export |
-| **Article Management** | Star, read/unread, trash, full-content extraction |
-| **Notifications** | Custom notification window with batching and keyword filters |
+| **Feed Management** | RSS, Atom, XML, Reddit integration, YouTube channels/playlists/videos, OPML import/export |
+| **Article Management** | Star, read/unread, trash, full-content extraction, text selection tools |
+| **Notifications** | Custom notification window, live article updates, tray history, batching, keyword filters |
 | **Layouts** | 3-panel, 2-panel, 1-panel, horizontal-split |
-| **Customization** | 6 themes, reading preferences, global hotkeys |
+| **Customization** | 6 themes, reading preferences, text-selection toolbar, global hotkeys |
 | **Privacy** | 100% local SQLite, zero tracking |
 
 ---
@@ -32,12 +32,12 @@ Here you can learn about the functions and detailed usage of CyberFeeds.
 
 ### Core Features
 - [Feed Management](Feed-Management) — Subscribe, discover, OPML, Reddit, [YouTube](YouTube)
-- [Article Management](Article-Management) — Reading, star, trash, layouts
-- [Notifications](Notifications) — Smart alerts, batching, snooze
+- [Article Management](Article-Management) — Reading, text selection, YouTube playback, star, trash, layouts
+- [Notifications](Notifications) — Smart alerts, live updates, tray history, batching, snooze
 - [Settings](Settings) — All configurable options
 
 ### YouTube
-- [YouTube Channels](YouTube) — Automatic feed resolution, supported URLs, duplicate elimination
+- [YouTube Channels](YouTube) — Automatic feed resolution, in-app playback, supported URLs, duplicate elimination
 
 ### Reference
 - [Keyboard Shortcuts](Keyboard-Shortcuts) — Complete shortcut reference

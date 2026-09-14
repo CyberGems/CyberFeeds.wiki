@@ -28,7 +28,6 @@ This guide covers installing CyberFeeds, building from source, and keeping it up
 - Installs the application
 - Creates Start Menu shortcuts
 - Creates Desktop shortcut (optional)
-- Registers file associations (.opml)
 
 ### Windows SmartScreen
 
@@ -104,7 +103,7 @@ CyberFeeds can launch automatically when you sign in:
 | **Auto-update** | Enable/disable automatic checking |
 
 ### Manual Update
-1. Go to Settings → General → **Check for Updates**
+1. Open the **About CyberFeeds** dialog and choose **Check for updates**
 2. Or: Download the latest installer from releases
 
 ---
@@ -114,15 +113,12 @@ CyberFeeds can launch automatically when you sign in:
 ### Default Locations
 | Data | Location |
 |---|---|
-| **Database** | `%APPDATA%\CyberFeeds\db.sqlite` |
-| **Settings** | `%APPDATA%\CyberFeeds\settings.json` |
-| **Logs** | `%APPDATA%\CyberFeeds\logs\` |
+| **Database and settings** | `%APPDATA%\CyberFeeds\cybersfeeds.db` |
+| **Database sidecar files** | `%APPDATA%\CyberFeeds\cybersfeeds.db-wal` and `%APPDATA%\CyberFeeds\cybersfeeds.db-shm` while the app is running |
 
-### Portable Mode
-CyberFeeds can run in portable mode:
-- All data stored in application folder
-- No traces in AppData
-- Ideal for USB drives
+Settings, feed subscriptions, articles, and notification history are stored in the SQLite database. Development builds use `%APPDATA%\CyberFeeds-dev`.
+
+CyberFeeds currently ships as an assisted Windows installer. A portable build is not included in the release packages.
 
 ---
 
