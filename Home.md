@@ -1,4 +1,8 @@
-# Welcome to the CyberFeeds Wiki!
+<p align="center">
+  <img src="https://raw.githubusercontent.com/CyberGems/CyberFeeds/main/resources/icon.png" width="120" alt="CyberFeeds logo" />
+</p>
+
+<h1 align="center">Welcome to the CyberFeeds Wiki!</h1>
 
 **CyberFeeds** is a performance-first, full-featured RSS/Atom feed reader desktop application. Subscribe to feeds, read articles with full-content extraction, manage your reading flow, and get smart notifications when new articles are published.
 
