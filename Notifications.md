@@ -76,8 +76,10 @@ Each notification shows:
 Mute feeds to suppress their notifications:
 1. Go to Settings → Notifications
 2. Select feeds to mute
-3. Muted feeds won't trigger notifications
+3. Muted feeds will not trigger notifications
 4. Articles still download normally
+
+Settings displays a dedicated header badge showing the exact number of currently muted feeds without shifting surrounding controls.
 
 ### Per-Feed Control
 Right-click a feed → **Notification settings**:
@@ -135,10 +137,12 @@ Temporarily suppress all notifications:
 
 ### History Panel
 View past notifications:
-- Access via the Notification History panel
+- Access via the Notification History panel or the Inbox panel
 - Shows recent notification entries with feed icons and thumbnails when available
-- The top-bar badge tracks entries added since the history was last opened
-- Clear history option
+- **Progressive batch rendering**: Uses `IntersectionObserver` to render items incrementally in batches (50 to 80 cards). This prevents DOM explosion and UI freezing even with 1,000+ stored notifications.
+- **Adaptive badges**: The top-bar notification badge automatically adopts your active theme accent color. If stored notifications reach the configured history limit, the badge switches to a red limit warning indicator.
+- **Batched event throttling**: Real-time incoming notifications during background feed fetching are throttled with 500ms batching to ensure zero UI lag.
+- Clear history option to remove all stored entries
 
 ### History Settings
 | Setting | Description |
@@ -147,7 +151,7 @@ View past notifications:
 | **Unlimited** | Set the limit to Unlimited to keep all history items |
 
 ### Tray History
-The system-tray menu includes a **Recent notifications** submenu. Select an item to open its article, or choose **View all notifications** to open the full history panel.
+The system-tray menu includes a real-time synchronized **Recent notifications** submenu. Select an item to open its article, or choose **View all notifications** to open the full history panel.
 
 ---
 

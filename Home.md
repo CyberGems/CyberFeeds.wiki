@@ -35,19 +35,19 @@ Here you can learn about the functions and detailed usage of CyberFeeds.
 ## Document Index
 
 ### Core Features
-- [Feed Management](Feed-Management) — Subscribe, discover, OPML, Reddit, [YouTube](YouTube)
-- [Article Management](Article-Management) — Reading, text selection, YouTube playback, star, trash, layouts
-- [Notifications](Notifications) — Smart alerts, live updates, tray history, batching, snooze
-- [Settings](Settings) — All configurable options
+- [Feed Management](Feed-Management): Subscribe, discover, OPML, Reddit, and [YouTube](YouTube)
+- [Article Management](Article-Management): Reading, text selection, YouTube in-app or browser playback, star, trash, layouts
+- [Notifications](Notifications): Smart alerts, live updates, progressive history rendering, tray history, batching, snooze
+- [Settings](Settings): All configurable options, multi-monitor display memory, and preferences
 
 ### YouTube
-- [YouTube Channels](YouTube) — Automatic feed resolution, in-app playback, supported URLs, duplicate elimination
+- [YouTube Channels](YouTube): Automatic feed resolution, in-app or external playback, supported URLs, duplicate elimination
 
 ### Reference
-- [Keyboard Shortcuts](Keyboard-Shortcuts) — Complete shortcut reference
-- [Installation & Setup](Installation-and-Setup) — Install, build, auto-start
-- [FAQ](FAQ) — Frequently asked questions
-- [Changelog](https://github.com/CyberGems/CyberFeeds/releases) — Release history
+- [Keyboard Shortcuts](Keyboard-Shortcuts): Complete shortcut reference
+- [Installation & Setup](Installation-and-Setup): Install, build, auto-start, and interactive auto-updates
+- [FAQ](FAQ): Frequently asked questions
+- [Changelog](https://github.com/CyberGems/CyberFeeds/releases): Release history
 
 
 ---

@@ -35,6 +35,7 @@ CyberFeeds provides extensive configuration options accessible through the Setti
 | **Sidebar font size** | Sidebar text size |
 | **List font size** | Article list text size |
 | **Floating text selection toolbar** | Show Search, Copy, and Translate actions when selecting article text |
+| **Play YouTube in-app** | Toggle between streaming YouTube videos embedded in the reader or opening in your default browser |
 
 ---
 
@@ -62,7 +63,7 @@ CyberFeeds provides extensive configuration options accessible through the Setti
 | **Max stack count** | Maximum simultaneous notifications |
 | **Margins X/Y** | Offset from screen edge |
 | **Max width/height** | Notification size limits |
-| **Feed filters** | Muted feeds |
+| **Feed filters** | Muted feeds with a dedicated counter badge in the section header |
 | **Keyword filters** | Watch keywords |
 | **Snooze duration** | Default snooze time |
 | **Open behavior** | Open in browser or app |
@@ -154,12 +155,14 @@ Configure a custom browser for opening articles:
 
 ---
 
-## Window State
+## Window State & Multi-Monitor Support
 
-CyberFeeds remembers window state:
-- Window position and size
+CyberFeeds remembers window state across sessions and multi-monitor setups:
+- Window position, dimensions, and maximized status
+- Active monitor: display bounds are preserved when minimizing to the system tray
+- Restoring from tray, notifications, or a second-instance launch accurately restores and maximizes the window on its saved target display
 - Panel sizes and splitter positions
 - Sidebar collapsed state
 - Last selected feed and article
 
-State is saved automatically and restored on next launch.
+State is saved automatically and restored on launch.

@@ -28,7 +28,12 @@ CyberFeeds automatically detects and resolves these YouTube URL formats:
 4. Click **Preview** to see the channel's videos
 5. Click **Subscribe**
 
-YouTube articles include a **Play video** control in the reader. Use it to watch the video inside CyberFeeds, or use **Watch on YouTube** to open the original page in your browser.
+YouTube articles include a **Play video** control on the video thumbnail. You can watch the video inside CyberFeeds or open the original page in your default browser:
+
+- **Playback Preference**: In **Settings → Reading Preferences**, you can toggle **Play YouTube videos in-app**. When enabled, clicking the play button loads an embedded player directly inside the article viewer. When disabled, clicking the video opens it directly in your default external web browser.
+- **Initial Paused State**: Embedded video players always initialize in a paused state when opening an article, preventing unexpected background playback or sudden audio.
+- **Refined Play Overlay**: Video thumbnail cards feature an enlarged, accessible play button overlay for quick playback.
+- **Direct Watch Link**: Every YouTube article includes a **Watch on YouTube** action to open the original page at any time.
 
 ---
 
@@ -37,9 +42,9 @@ YouTube articles include a **Play video** control in the reader. Use it to watch
 1. **URL Detection**: CyberFeeds recognizes any YouTube URL automatically
 2. **Feed Resolution**: The URL is resolved to the canonical RSS feed (`youtube.com/feeds/videos.xml`) via oEmbed or channel metadata
 3. **GUID Normalization**: Each video gets a canonical GUID based on its video ID, preventing duplicates
-4. **Thumbnail Fetching**: Video thumbnails are loaded directly from YouTube's CDN (`ytimg.com`)
+4. **Thumbnail Fetching**: High-resolution video thumbnails are loaded directly from YouTube's CDN (`ytimg.com`)
 5. **Link Normalization**: Article links point directly to `youtube.com/watch?v=ID`
-6. **In-App Playback**: Video articles can be played in an embedded reader player without leaving CyberFeeds
+6. **In-App Playback**: Video articles can be played in an embedded reader player with injected canonical headers to ensure stable playback without error 153
 
 ---
 
@@ -48,7 +53,8 @@ YouTube articles include a **Play video** control in the reader. Use it to watch
 - **Zero setup**: Paste any YouTube channel or video URL and subscribe
 - **Duplicate elimination**: Videos are deduplicated by their canonical video ID
 - **Direct thumbnails**: Reliable thumbnail loading from YouTube's CDN
-- **In-app playback**: Play supported videos directly in the article viewer
+- **In-app or browser playback**: Choose whether videos play embedded or launch in your default web browser
+- **Paused initialization**: Embedded players start paused to keep your reading quiet and controlled
 - **Watch links**: One-click to open videos on YouTube
 - **Feed Preview**: Preview videos, title, and article count before subscribing
 - **Playlists**: Subscribe to any YouTube playlist the same way as channels

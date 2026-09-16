@@ -34,8 +34,8 @@ Each article shows:
 | **Today** | Articles from today |
 
 ### Sorting
-- **Newest first** — Default, most recent at top
-- **Oldest first** — Chronological order
+- **Newest first**: Default, most recent at top
+- **Oldest first**: Chronological order
 
 ---
 
@@ -45,7 +45,7 @@ Each article shows:
 Click an article to open in the viewer:
 - Full article text with formatting
 - Images and embedded media
-- YouTube video playback inside the viewer when a video article is selected
+- YouTube video playback inside the viewer when configured
 - A floating toolbar for searching, copying, or translating selected text
 - Original article link
 - Publication metadata
@@ -58,7 +58,7 @@ Clean, distraction-free reading:
 - Reading theme (sepia, dark, light)
 
 ### Text Selection
-Select text inside an article to open the floating selection toolbar:
+Select text inside an article (including article titles starting smoothly from the very first character) to open the floating selection toolbar:
 - **Search**: Search the selected text on Google
 - **Copy**: Copy the selected text to the clipboard
 - **Translate**: Translate the selected text
@@ -66,7 +66,10 @@ Select text inside an article to open the floating selection toolbar:
 The toolbar can be enabled or disabled in Settings → General → Floating text selection toolbar.
 
 ### YouTube Playback
-YouTube articles show their featured image with a play control. Select **Play video** to watch inside CyberFeeds, or use **Watch on YouTube** to open the original page in your browser.
+YouTube articles show their featured image with an enlarged play control. Depending on your preference in **Settings → Reading Preferences → Play YouTube videos in-app**:
+- **In-App Streaming**: Plays the video embedded directly inside the article viewer, cleanly initialized in a paused state to prevent unwanted audio.
+- **External Browser**: Opens the original video directly in your default web browser upon clicking play.
+- **Direct Link**: Use **Watch on YouTube** to open the video in your browser at any time.
 
 ### Reading Settings
 | Setting | Description |
@@ -75,6 +78,7 @@ YouTube articles show their featured image with a play control. Select **Play vi
 | **Line height** | Spacing between lines |
 | **Max width** | Maximum content width |
 | **Reading theme** | Color scheme for reader |
+| **Play YouTube in-app** | Stream YouTube videos in the reader or open in default browser |
 
 ### External Browser
 Open articles in your default browser:
@@ -140,8 +144,8 @@ Permanently delete all trashed articles:
 
 ### Auto-Cleanup
 Configure automatic cleanup:
-- **Cleanup read articles** — Delete read articles after N days
-- **Auto-cleanup on startup** — Run cleanup when app launches
+- **Cleanup read articles**: Delete read articles after N days
+- **Auto-cleanup on startup**: Run cleanup when app launches
 
 ---
 

@@ -93,9 +93,9 @@ CyberFeeds can launch automatically when you sign in:
 ## Auto-Update
 
 ### How It Works
-1. CyberFeeds periodically checks GitHub Releases
-2. When an update is available, a notification appears
-3. Download and install from the prompt
+1. CyberFeeds periodically checks GitHub Releases for new updates
+2. When an update is detected, an interactive update dialog appears with an instant changelog peek showcasing release highlights
+3. You can choose to install immediately, review full release notes in your browser, or skip the current release version
 
 ### Update Settings
 | Setting | Description |
@@ -104,7 +104,7 @@ CyberFeeds can launch automatically when you sign in:
 
 ### Manual Update
 1. Open the **About CyberFeeds** dialog and choose **Check for updates**
-2. Or: Download the latest installer from releases
+2. Or: Download the latest installer from GitHub Releases
 
 ---
 

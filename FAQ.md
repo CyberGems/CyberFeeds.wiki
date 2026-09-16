@@ -33,6 +33,9 @@ Yes. Enter `r/subreddit` or `u/username` in the Add Feed dialog. CyberFeeds uses
 ### Can I subscribe to YouTube channels?
 Yes. Paste a YouTube channel, playlist, or video URL (for example, `youtube.com/@ChannelName`) into the Add Feed dialog. CyberFeeds resolves it to the RSS feed and lets you play video articles inside the reader; no browser extensions or manual channel ID lookups are needed. See [YouTube Channels](YouTube) for details.
 
+### Can I choose whether YouTube videos open in CyberFeeds or in my web browser?
+Yes. In **Settings → Reading Preferences**, toggle **Play YouTube videos in-app**. When enabled, clicking the play button on an article thumbnail plays the video directly inside the article viewer (starting paused to avoid sudden sound). When disabled, clicking it launches the video directly in your default web browser.
+
 ### How do I import feeds from another reader?
 1. Export an OPML file from your old reader
 2. In CyberFeeds: Settings → Data → Import OPML
@@ -52,7 +55,7 @@ Yes. Create folders via Add Folder, then drag feeds into them.
 CyberFeeds fetches the article URL and extracts the main content using a worker thread. This provides clean, readable text even for feeds that only publish summaries. YouTube articles use their feed metadata and do not need full-page extraction.
 
 ### Can I search or translate selected text?
-Yes. Select text in the article viewer to open the floating toolbar, then choose **Search**, **Copy**, or **Translate**. The toolbar can be disabled in Settings → General.
+Yes. Select text in the article viewer (including article titles starting smoothly from the very first character) to open the floating toolbar, then choose **Search**, **Copy**, or **Translate**. The toolbar can be disabled in Settings → General.
 
 ### Can I star articles for later?
 Yes. Click the star icon in the article viewer. Starred articles are preserved and can be filtered.
@@ -73,8 +76,11 @@ Yes. Use the search field in the article list. With Instant search enabled, resu
 ### How do notifications work?
 When new articles arrive, a custom notification window appears. You can click to open the article or dismiss the notification.
 
+### Why is notification history fast and responsive even with thousands of items?
+CyberFeeds uses progressive batch rendering via `IntersectionObserver`, loading 50 to 80 cards at a time as you scroll instead of mounting thousands of DOM elements and active tooltips at once. In addition, real-time incoming notification events are throttled with 500ms batching, preventing UI freezing or high CPU/memory spikes.
+
 ### Can I mute specific feeds?
-Yes. Go to Settings → Notifications → Feed filters to mute specific feeds.
+Yes. Go to Settings → Notifications → Feed filters to mute specific feeds. The number of muted feeds is displayed in a dedicated badge in the section header.
 
 ### What are keyword filters?
 Keyword filters only notify you about articles containing specific words. Add keywords in Settings → Notifications.
@@ -100,6 +106,9 @@ By default, notifications are suppressed during fullscreen applications (games, 
 ### Can I change the layout?
 Yes. Choose from 3-panel, 2-panel, 1-panel, or horizontal-split layouts in Settings.
 
+### Does CyberFeeds remember which monitor it was open on in multi-monitor setups?
+Yes. CyberFeeds remembers window display coordinates and monitor state when minimizing to the system tray. Restoring from tray, notifications, or a second-instance launch nudges the window onto the designated saved monitor before maximizing.
+
 ### Can I use a custom browser?
 Yes. Set a custom browser path in Settings → General to open articles in your preferred browser.
 
@@ -108,6 +117,7 @@ Yes. Set a custom browser path in Settings → General to open articles in your 
 - Line height
 - Maximum content width
 - Reading theme (sepia, dark, light)
+- Play YouTube videos in-app (embedded vs default browser)
 
 ---
 
