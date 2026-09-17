@@ -25,6 +25,8 @@ Each article shows:
 - Read/unread indicator
 - Star status
 
+Clicking a selected article card deselects it and returns to the welcome screen.
+
 ### Filtering
 | Filter | Description |
 |---|---|
@@ -64,6 +66,21 @@ Select text inside an article (including article titles starting smoothly from t
 - **Translate**: Translate the selected text
 
 The toolbar can be enabled or disabled in Settings → General → Floating text selection toolbar.
+
+### In-Article Search
+Press `Ctrl+F` or click the search icon in the reader toolbar to open the in-article search bar:
+- Real-time text highlighting without disrupting active video or audio playback
+- Match counter displaying current match index and total results (e.g. "3/12")
+- Next match (`Enter` or `F3`) and Previous match (`Shift+Enter` or `Shift+F3`) navigation
+- Matches smoothly scroll into center view
+- Press `Escape` or click the close button to dismiss the search bar and remove highlights
+
+### Sticky Reader Header
+When scrolling down past the main article header:
+- A compact sticky bar slides down smoothly beneath the toolbar
+- Displays the feed favicon and article title
+- Native tooltip preview on hover
+- Click anywhere on the header or top arrow icon to instantly scroll back to the top of the article
 
 ### YouTube Playback
 YouTube articles show their featured image with an enlarged play control. Depending on your preference in **Settings → Reading Preferences → Play YouTube videos in-app**:
@@ -174,6 +191,9 @@ Search across all articles:
 | **Home** | Select the first loaded article |
 | **End** | Select the last loaded article |
 | **Delete** | Move to trash |
+| **Ctrl+F** | Open in-article search bar |
+| **Enter** / **Shift+Enter** | Next / previous search match |
+| **Escape** | Close in-article search bar |
 
 ---
 

@@ -31,6 +31,8 @@ When the main article list is active and no modal or panel is open:
 | **End** | Select the last loaded article currently loaded |
 | **Delete** | Move the selected article to the trash |
 
+Clicking an active/selected article card deselects it and returns to the welcome screen.
+
 ---
 
 ## Search
@@ -48,10 +50,12 @@ With **Instant search** enabled, results update as you type. The search field is
 
 | Shortcut | Action |
 |---|---|
+| **Ctrl+F** | Open in-article search bar |
+| **Enter** / **Shift+Enter** | Next / previous match in active article (also **F3** / **Shift+F3**) |
 | **Enter** or **Space** | Play a YouTube video when its play control is focused |
-| **Escape** | Close the active panel or dismiss the text-selection toolbar |
+| **Escape** | Close active search bar, close panel, or dismiss text-selection toolbar |
 
-The viewer toolbar also provides buttons for font size, starring, sharing, opening in a browser, and fetching full content where applicable.
+The viewer toolbar also provides buttons for in-article search, font size, starring, sharing, opening in a browser, and fetching full content where applicable.
 
 ---
 
