@@ -12,6 +12,7 @@ CyberFeeds provides extensive configuration options accessible through the Setti
 | **Theme** | CyberFeeds, White, Purple, Blue, Gray, Yellow |
 | **Layout** | 3-panel, 2-panel, 1-panel, horizontal-split |
 | **Language** | English, Spanish |
+| **Interface scale** | Overall application size. It is also available from the welcome panel for quick adjustment. |
 | **Polling interval** | Minutes between feed refresh (default: 15) |
 | **Auto-start with Windows** | Launch at sign-in |
 | **Start minimized** | Start in system tray |
@@ -34,6 +35,7 @@ CyberFeeds provides extensive configuration options accessible through the Setti
 | **Reading theme** | Sepia, dark, light |
 | **Sidebar font size** | Sidebar text size |
 | **List font size** | Article list text size |
+| **Reader scale** | Adjust the article reader independently of the rest of the interface |
 | **Floating text selection toolbar** | Show Search, Copy, and Translate actions when selecting article text |
 | **Play YouTube in-app** | Toggle between streaming YouTube videos embedded in the reader or opening in your default browser |
 
