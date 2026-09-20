@@ -8,6 +8,8 @@
 
 Here you can learn about the functions and detailed usage of CyberFeeds.
 
+> New here? Start with [How do you use CyberFeeds?](How-Do-You-Use) for simple everyday examples.
+
 ---
 
 ## Key Features at a Glance
@@ -33,6 +35,9 @@ Here you can learn about the functions and detailed usage of CyberFeeds.
 ---
 
 ## Document Index
+
+### Start Here
+- [How Do You Use CyberFeeds?](How-Do-You-Use) — Simple everyday examples for new users
 
 ### Core Features
 - [Feed Management](Feed-Management): Subscribe, discover, OPML, Reddit, and [YouTube](YouTube)
