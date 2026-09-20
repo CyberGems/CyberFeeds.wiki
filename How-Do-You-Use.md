@@ -1,6 +1,6 @@
 # How Do You Use CyberFeeds?
 
-New to CyberFeeds? Start here. This page is not a technical manual. It is a set of simple everyday examples to help you get value from the app in your first five minutes.
+New to CyberFeeds? Start here with simple everyday examples to get value from the app in your first five minutes.
 
 Pick the situation that sounds like you, follow two or three steps, and you are done. Each example links to the full guide in case you want more detail later.
 
