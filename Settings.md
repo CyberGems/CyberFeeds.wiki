@@ -18,7 +18,8 @@ CyberFeeds provides extensive configuration options accessible through the Setti
 | **Start minimized** | Start in system tray |
 | **Minimize to tray** | Minimize sends to tray |
 | **Auto-update** | Check for updates automatically |
-| **Custom browser path** | External browser executable |
+| **External browser** | Auto-detect installed browsers (Chrome, Edge, Firefox, Brave, Opera, Vivaldi) or configure a custom browser |
+| **Close button behavior** | Choose between minimizing to system tray, quitting, or asking on close |
 | **Unread only** | Show only unread articles by default |
 | **Compact article list** | Dense list view |
 | **Show article thumbnails** | Thumbnails in article list |

@@ -41,6 +41,16 @@ Clicking a selected article card deselects it and returns to the welcome screen.
 
 ---
 
+## Article Tabs
+
+CyberFeeds supports multi-article reading via browser-style tabs:
+- **Open in Tabs**: Open multiple articles simultaneously in foreground or background tabs
+- **Tab Counter & Switcher**: Interactive counter button with a dropdown menu displaying all open tabs for fast navigation
+- **Chevron Scrolling**: Tab strips smoothly scroll horizontally when overflowing without shifting page layout
+- **Session Restore**: Open tabs are automatically preserved and restored across application restarts
+
+---
+
 ## Reading Articles
 
 ### Article Viewer
