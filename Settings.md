@@ -1,6 +1,6 @@
 # Settings
 
-CyberFeeds provides extensive configuration options accessible through the Settings panel.
+CyberFeeds provides extensive configuration options organized into dedicated categories in the Settings panel.
 
 ---
 
@@ -9,48 +9,43 @@ CyberFeeds provides extensive configuration options accessible through the Setti
 ### General
 | Setting | Description |
 |---|---|
-| **Theme** | CyberFeeds, White, Purple, Blue, Gray, Yellow |
-| **Layout** | 3-panel, 2-panel, 1-panel, horizontal-split |
-| **Language** | English, Spanish |
-| **Interface scale** | Overall application size. It is also available from the welcome panel for quick adjustment. |
-| **Polling interval** | Minutes between feed refresh (default: 15) |
+| **Language** | Interface language: English or Spanish |
+| **Personalization** | Configure display name, leave blank for greeting-only mode, or use default user title |
+| **Welcoming greetings** | Toggle dynamic status ticker in the titlebar and welcome screen |
+| **Polling interval** | Frequency for checking new articles across feeds (default: 15 minutes) |
+| **Startup fetch delay** | Delay before first fetch when launching (immediately, 5s, 10s, 15s) |
+| **Poll only when unfocused** | Pauses background fetches while reading to preserve list position |
+| **Instant search** | Search articles while typing or require pressing Enter |
+| **Floating selection toolbar** | Show Search, Copy, and Translate flyout when selecting article text |
+| **Play YouTube in-app** | Toggle embedded YouTube player or open directly in default browser |
+| **External browser** | Auto-detect installed browsers (Chrome, Edge, Firefox, Brave, Opera, Vivaldi) or configure a custom executable |
+| **Article tabs startup** | Restore previous session tabs or start clean |
 | **Auto-start with Windows** | Launch at sign-in |
-| **Start minimized** | Start in system tray |
-| **Minimize to tray** | Minimize sends to tray |
-| **Auto-update** | Check for updates automatically |
-| **External browser** | Auto-detect installed browsers (Chrome, Edge, Firefox, Brave, Opera, Vivaldi) or configure a custom browser |
-| **Close button behavior** | Choose between minimizing to system tray, quitting, or asking on close |
-| **Unread only** | Show only unread articles by default |
-| **Compact article list** | Dense list view |
-| **Show article thumbnails** | Thumbnails in article list |
-| **Instant search** | Search while typing |
+| **Start minimized** | Start in system tray (requires Auto-start) |
+| **Minimize to tray** | Minimize window to tray on close |
+| **Close button prompt** | Choose between minimizing to tray, quitting, or asking each time |
 
 ---
 
-### Reading
+### Appearance
 | Setting | Description |
 |---|---|
-| **Font size** | Reader text size |
-| **Line height** | Spacing between lines |
-| **Max width** | Maximum content width |
-| **Reading theme** | Sepia, dark, light |
-| **Sidebar font size** | Sidebar text size |
-| **List font size** | Article list text size |
-| **Reader scale** | Adjust the article reader independently of the rest of the interface |
-| **Floating text selection toolbar** | Show Search, Copy, and Translate actions when selecting article text |
-| **Play YouTube in-app** | Toggle between streaming YouTube videos embedded in the reader or opening in your default browser |
+| **Theme** | CyberFeeds (dark), Grayscale (monochrome), Light (Claro) |
+| **Layout** | 3-panel, 2-panel, 1-panel, horizontal-split |
+| **Show thumbnails** | Toggle article featured images in the article list |
+| **Interface scale** | Overall application zoom factor (accessible in Settings and Welcome screen) |
+| **Sidebar font size** | Independent sidebar font size control |
+| **List font size** | Independent article list font size control |
+| **Reader text size** | Independent reader text size control |
+| **Suite recommendations** | Show or hide the More from CyberGems strip in About and the tray menu |
 
 ---
 
-### Polling
+### Filters & Rules
 | Setting | Description |
 |---|---|
-| **Polling enabled** | Enable background polling |
-| **Polling interval** | Minutes between refresh cycles |
-| **Fetch on startup** | Fetch articles when app launches |
-| **Fetch on startup delay** | Delay before first fetch |
-| **Poll only when unfocused** | Reduce resource usage when active |
-| **Auto-fetch full content** | Extract full article text |
+| **Priority Topics (Highlights)** | Configure keywords to highlight priority articles with a star badge |
+| **Muted Topics (Rules)** | Automatically hide or mark as read articles matching specific keywords |
 
 ---
 
@@ -58,46 +53,31 @@ CyberFeeds provides extensive configuration options accessible through the Setti
 | Setting | Description |
 |---|---|
 | **Enable notifications** | Master notification toggle |
-| **Position** | Screen corner |
-| **Monitor** | Target monitor |
-| **Duration** | Display duration |
-| **Sound enabled** | Play sound with notifications |
-| **Custom sound path** | Custom sound file |
-| **Max stack count** | Maximum simultaneous notifications |
-| **Margins X/Y** | Offset from screen edge |
-| **Max width/height** | Notification size limits |
-| **Feed filters** | Muted feeds with a dedicated counter badge in the section header |
-| **Keyword filters** | Watch keywords |
-| **Snooze duration** | Default snooze time |
-| **Open behavior** | Open in browser or app |
-| **Show thumbnails** | Include thumbnails |
-| **Preload images** | Load images in notification |
-| **Disable on fullscreen** | Suppress during fullscreen |
-| **Close on view in app** | Auto-dismiss when opened |
-| **Display mode** | Automatic, detailed, or compact notification cards |
-| **Notification history limit** | Maximum stored history items, or Unlimited |
+| **Position** | Screen corner for notification cards |
+| **Display / Monitor** | Choose active display or designated monitor |
+| **Duration** | Visibility timer for notification cards |
+| **Display mode** | Automatic, Detailed, or Compact |
+| **Alert sound** | Default sound or custom audio file |
+| **History limit** | Notification history capacity (or Unlimited) |
 
 ---
 
-### Data
+### Keyboard
 | Setting | Description |
 |---|---|
-| **Cleanup read articles** | Delete read articles after N days |
-| **Auto-cleanup on startup** | Run cleanup when app launches |
-| **Import OPML** | Import feeds from OPML file |
-| **Export OPML** | Export feeds to OPML file |
-| **Backup** | Create a JSON backup of settings, folders, feeds, and starred articles |
-| **Restore** | Restore from backup |
+| **Global / App Hotkeys** | Configure application shortcuts and global hotkeys |
 
 ---
 
-### Hotkeys
-| Setting | Default | Description |
-|---|---|---|
-| **Show/Hide** | Alt+Shift+S | Toggle main window |
-| **Notifications** | Disabled | Toggle notification panel |
-| **Settings** | Disabled | Open settings |
-| **Fetch Now** | Disabled | Refresh all feeds |
+### Backup & Data
+| Setting | Description |
+|---|---|
+| **OPML Import/Export** | Import or export feeds with folder structures preserved |
+| **Scheduled Automatic Backups** | Automated periodic backups with rotation management |
+| **Global Backup & Restore** | Export or import complete configuration (feeds, folders, starred articles, settings) |
+| **Maintenance** | Database optimization and automatic cleanup of read articles |
+| **Storage & Diagnostics** | Open local data folder and view library storage |
+| **Danger Zone** | Reset settings to defaults or delete all feeds |
 
 ---
 
@@ -106,16 +86,12 @@ CyberFeeds provides extensive configuration options accessible through the Setti
 ### Available Themes
 | Theme | Description |
 |---|---|
-| **CyberFeeds** | Default dark theme |
-| **Gray** | Grayscale dark theme |
-| **White** | Light color scheme |
-| **Purple** | Dracula color palette |
-| **Blue** | Nord color palette |
-| **Yellow** | Monokai color palette |
+| **CyberFeeds** | Default high-contrast dark theme |
+| **Grayscale** | Distraction-free monochrome dark theme |
+| **Light** | Crisp, warm daylight theme (Claro) |
 
 ### Theme Application
-- Themes apply immediately
-- All UI elements update
+- Themes apply immediately across all panels and dialogs
 - Custom CSS variables per theme
 - Reading theme independent of UI theme
 
@@ -125,13 +101,13 @@ CyberFeeds provides extensive configuration options accessible through the Setti
 
 ### Backup
 Create a full backup of your data:
-1. Go to Settings → Data → **Backup**
+1. Go to Settings → Backup & Data → **Backup**
 2. Choose save location
 3. Backup includes: feeds, articles, settings
 
 ### Restore
 Restore from a backup:
-1. Go to Settings → Data → **Restore**
+1. Go to Settings → Backup & Data → **Restore**
 2. Select backup file
 3. App restarts with restored data
 
@@ -153,7 +129,7 @@ Restore from a backup:
 
 Configure a custom browser for opening articles:
 1. Go to Settings → General
-2. Set **Custom browser path**
+2. Set **Custom browser path** or select from detected browsers
 3. Articles open in your preferred browser
 
 ---

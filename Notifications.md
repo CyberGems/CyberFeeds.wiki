@@ -8,7 +8,9 @@ CyberFeeds features a custom notification window that alerts you to new articles
 
 When new articles are published:
 - A custom notification window appears
-- Notifications are batched to avoid flooding
+- All new articles discovered during a polling scan cycle are grouped into a single unified batch
+- Articles are prioritized by publication date so the newest content appears at the top
+- Scrolling with the mouse wheel automatically pauses the auto-hide timer to protect your reading place
 - Click to open the article
 - Configure which feeds and keywords trigger alerts
 
