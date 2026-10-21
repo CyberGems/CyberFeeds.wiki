@@ -117,11 +117,13 @@ Restore from a backup:
 | **Import OPML** | Add feeds from another reader |
 | **Export OPML** | Export feeds for backup/transfer |
 
-### Cleanup
+### Cleanup & Storage Maintenance
 | Setting | Description |
 |---|---|
-| **Cleanup read articles** | Auto-delete read articles after N days |
-| **Auto-cleanup on startup** | Run cleanup on launch |
+| **Cleanup read articles** | Auto-delete read articles older than a selected threshold (e.g. 7, 14, 30, 90 days) |
+| **Selective cleanup scope** | Target read articles, orphaned image thumbnails, and SQLite database compaction (VACUUM) individually or combined |
+| **Reactive progress & feedback** | Real-time banner displaying operation progress, reclaimed storage bytes, and status |
+| **Auto-cleanup on startup** | Automatically run configured cleanup routines on launch |
 
 ---
 
