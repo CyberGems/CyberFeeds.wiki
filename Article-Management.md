@@ -96,7 +96,8 @@ When scrolling down past the main article header:
 YouTube articles show their featured image with an enlarged play control. Depending on your preference in **Settings → Reading Preferences → Play YouTube videos in-app**:
 - **In-App Streaming**: Plays the video embedded directly inside the article viewer, cleanly initialized in a paused state to prevent unwanted audio.
 - **External Browser**: Opens the original video directly in your default web browser upon clicking play.
-- **Direct Link**: Use **Watch on YouTube** to open the video in your browser at any time.
+- **Direct Link**: Use **Watch on YouTube** to open the video in your configured browser at any time.
+- **Video Badges & Instant Filtering**: Articles containing videos display a distinctive video badge on their card in the article list. The **Videos** filter chip allows instant filtering across large libraries powered by an indexed database column.
 
 ### Reading Settings
 | Setting | Description |
