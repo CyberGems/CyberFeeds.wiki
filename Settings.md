@@ -19,7 +19,8 @@ CyberFeeds provides extensive configuration options organized into dedicated cat
 | **Floating selection toolbar** | Show Search, Copy, and Translate flyout when selecting article text |
 | **Play YouTube in-app** | Toggle embedded YouTube player or open directly in default browser |
 | **External browser** | Auto-detect installed browsers (Chrome, Edge, Firefox, Brave, Opera, Vivaldi) or configure a custom executable |
-| **Article tabs startup** | Restore previous session tabs or start clean |
+| **Open articles in tabs** | Toggle opening articles in independent tabs or viewing directly in the reader pane |
+| **Article tabs startup** | Restore previous session tabs or start clean (disabled when tab mode is off) |
 | **Auto-start with Windows** | Launch at sign-in |
 | **Start minimized** | Start in system tray (requires Auto-start) |
 | **Minimize to tray** | Minimize window to tray on close |
