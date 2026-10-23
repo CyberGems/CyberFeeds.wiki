@@ -121,7 +121,14 @@ Yes. Set a custom browser path in Settings → General to open articles in your 
 ## Privacy
 
 ### Is my data stored in the cloud?
-No. All data is stored locally in a SQLite database. No data is sent to external servers except for fetching feeds.
+No. All data is stored locally in a SQLite database. There are no accounts and no telemetry.
+
+Some features connect to external services when you use them:
+- Fetching feeds and extracting full article content contact the websites you subscribe to
+- Translate sends the selected text to Google Translate, with a MyMemory fallback
+- Search opens the selected text as a Google search in your browser
+- In-app YouTube playback loads the video from YouTube
+- Update checks contact GitHub
 
 ### What data is stored locally?
 - Feed subscriptions
