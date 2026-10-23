@@ -47,7 +47,7 @@ CyberFeeds supports multi-article reading via browser-style tabs:
 - **Open in Tabs**: Open multiple articles simultaneously in foreground or background tabs
 - **Tab Counter & Switcher**: Interactive counter button with a dropdown menu displaying all open tabs for fast navigation
 - **Chevron Scrolling**: Tab strips smoothly scroll horizontally when overflowing without shifting page layout
-- **Session Restore**: Open tabs are automatically preserved and restored across application restarts
+- **Session Restore**: With tab mode enabled and startup set to restore, open tabs are preserved and restored across application restarts. Turning tab mode off closes open tabs and clears the saved session.
 
 ---
 
@@ -67,7 +67,7 @@ Clean, distraction-free reading:
 - Adjustable font size
 - Configurable line height
 - Maximum content width
-- Reading theme (sepia, dark, light)
+- Theme-aware reading view (follows the app theme)
 
 ### Text Selection
 Select text inside an article (including article titles starting smoothly from the very first character) to open the floating selection toolbar:

@@ -20,7 +20,7 @@ Here you can learn about the functions and detailed usage of CyberFeeds.
 | **Article Management** | Star, read/unread, trash, full-content extraction, text selection tools |
 | **Notifications** | Custom notification window, live article updates, tray history, batching, keyword filters |
 | **Layouts** | 3-panel, 2-panel, 1-panel, horizontal-split |
-| **Customization** | 6 themes, reading preferences, text-selection toolbar, global hotkeys |
+| **Customization** | 3 themes, reading preferences, text-selection toolbar, global hotkeys |
 | **Privacy** | 100% local SQLite, zero tracking |
 
 ---

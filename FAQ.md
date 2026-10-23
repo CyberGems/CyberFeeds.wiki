@@ -96,12 +96,9 @@ By default, notifications are suppressed during fullscreen applications (games, 
 ## Customization
 
 ### What themes are available?
-- CyberFeeds (default)
-- White
-- Purple
-- Blue
-- Gray
-- Yellow
+- CyberFeeds (default high-contrast dark theme)
+- Grayscale (distraction-free monochrome dark theme)
+- Light (crisp, warm daylight theme)
 
 ### Can I change the layout?
 Yes. Choose from 3-panel, 2-panel, 1-panel, or horizontal-split layouts in Settings.
@@ -116,7 +113,7 @@ Yes. Set a custom browser path in Settings → General to open articles in your 
 - Font size
 - Line height
 - Maximum content width
-- Reading theme (sepia, dark, light)
+- Theme-aware reading view (follows the app theme)
 - Play YouTube videos in-app (embedded vs default browser)
 
 ---

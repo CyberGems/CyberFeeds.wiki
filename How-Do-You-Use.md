@@ -67,7 +67,7 @@ Learn more: [Notifications](Notifications)
 You open an article and it is full of ads, popups, and tiny text.
 
 1. Click the article to open it in the viewer.
-2. Use reader settings to bump the font size and pick a comfortable theme like sepia or dark.
+2. Use reader settings to bump the font size and pick a comfortable theme like Grayscale or Light.
 3. If it is worth keeping, click the **star** icon. Later, filter by **Starred** to find it in seconds.
 
 Tip: select any sentence to get a small toolbar with Search, Copy, and Translate. Great for quick lookups while reading.
