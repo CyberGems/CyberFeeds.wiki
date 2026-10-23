@@ -29,7 +29,7 @@ The custom notification window is:
 Each notification shows:
 - Feed name and icon
 - Article title
-- Publication time
+- Receipt time (when the notification was received)
 - Thumbnail (if available)
 - Multi-line notification description
 - Action buttons

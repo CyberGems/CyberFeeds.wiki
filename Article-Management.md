@@ -105,7 +105,6 @@ YouTube articles show their featured image with an enlarged play control. Depend
 | **Font size** | Reader text size |
 | **Line height** | Spacing between lines |
 | **Max width** | Maximum content width |
-| **Reading theme** | Color scheme for reader |
 | **Play YouTube in-app** | Stream YouTube videos in the reader or open in default browser |
 
 ### External Browser
