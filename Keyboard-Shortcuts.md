@@ -10,12 +10,22 @@ These can work while CyberFeeds is minimized or another application is active. T
 
 | Default | Action | Status |
 |---|---|---|
-| **Alt+Shift+S** | Show or hide CyberFeeds | Enabled by default |
+| **Alt+S** | Show or hide CyberFeeds | Enabled by default |
 | **None** | Open the Notifications panel | Optional, assign a shortcut |
 | **None** | Open Settings | Optional, assign a shortcut |
 | **None** | Fetch feeds now | Optional, assign a shortcut |
 
 Each action can be assigned a shortcut and can be switched between **Global** and **App** scope. The default reset keeps only Show / Hide enabled.
+
+---
+
+## Window Controls
+
+| Shortcut | Action |
+|---|---|
+| **Alt+M** or **F11** | Maximize or restore the application window |
+| **Ctrl+M** | Minimize the application window |
+| **Ctrl+W** | Close window (respects close action preference: minimize to tray, quit, or ask) |
 
 ---
 
@@ -50,7 +60,7 @@ With **Instant search** enabled, results update as you type. The search field is
 
 | Shortcut | Action |
 |---|---|
-| **Ctrl+F** | Open in-article search bar |
+| **Alt+F** | Open in-article search bar |
 | **Enter** / **Shift+Enter** | Next / previous match in active article (also **F3** / **Shift+F3**) |
 | **Enter** or **Space** | Play a YouTube video when its play control is focused |
 | **Escape** | Close active search bar, close panel, or dismiss text-selection toolbar |

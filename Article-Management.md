@@ -78,7 +78,7 @@ Select text inside an article (including article titles starting smoothly from t
 The toolbar can be enabled or disabled in Settings → General → Floating text selection toolbar.
 
 ### In-Article Search
-Press `Ctrl+F` or click the search icon in the reader toolbar to open the in-article search bar:
+Press `Alt+F` (or `F3`) or click the search icon in the reader toolbar to open the in-article search bar:
 - Real-time text highlighting without disrupting active video or audio playback
 - Match counter displaying current match index and total results (e.g. "3/12")
 - Next match (`Enter` or `F3`) and Previous match (`Shift+Enter` or `Shift+F3`) navigation
