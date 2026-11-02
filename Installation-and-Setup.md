@@ -40,6 +40,18 @@ To continue:
 
 ---
 
+## First Launch
+
+The first time CyberFeeds starts with an empty library, a short welcome wizard guides you through:
+
+1. **Language**: switch between English and Spanish instantly
+2. **Theme**: Dark, Grayscale, or Light, applied live as you pick
+3. **First feeds**: paste any feed URL, pick suggestions (CyberFeeds releases, r/technology, TED, BBC News, GitHub Blog), or import an OPML backup
+
+The wizard is skippable (Esc or Skip) and nothing is forced. You can reopen it anytime from **Settings > General > Welcome wizard**; that preview applies language and theme live but adds no feeds.
+
+---
+
 ## Building from Source
 
 ### Prerequisites

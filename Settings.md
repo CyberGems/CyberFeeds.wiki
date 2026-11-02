@@ -11,6 +11,7 @@ CyberFeeds provides extensive configuration options organized into dedicated cat
 |---|---|
 | **Language** | Interface language: English or Spanish |
 | **Personalization** | Configure display name, leave blank for greeting-only mode, or use default user title |
+| **Welcome wizard preview** | Reopen the first-run welcome wizard; applies language and theme live, adds no feeds |
 | **Welcoming greetings** | Toggle dynamic status ticker in the titlebar and welcome screen |
 | **Polling interval** | Frequency for checking new articles across feeds (default: 15 minutes) |
 | **Startup fetch delay** | Delay before first fetch when launching (immediately, 5s, 10s, 15s) |
