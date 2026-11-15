@@ -12,12 +12,12 @@ Funcionan aunque CyberFeeds esté minimizado o haya otra aplicación activa. Se 
 
 | Valor por defecto | Acción | Estado |
 |---|---|---|
-| **Alt+S** | Muestra u oculta CyberFeeds | Activado por defecto |
+| **Alt+Shift+R** | Muestra u oculta CyberFeeds | Activado por defecto |
 | **Ninguno** | Abre el panel de Notificaciones | Opcional, asigna un atajo |
 | **Ninguno** | Abre Configuración | Opcional, asigna un atajo |
 | **Ninguno** | Descarga las fuentes ahora | Opcional, asigna un atajo |
 
-Cada acción puede tener su propio atajo y alternar entre ámbito **Global** y **Aplicación**. El restablecimiento por defecto deja activado solo Mostrar / Ocultar.
+Cada acción puede tener su propio atajo. Mostrar / Ocultar siempre usa el ámbito **Global**; las demás acciones configurables pueden usar ámbito **Global** o **Aplicación**. Restablecer los valores por defecto deja activado solo Mostrar / Ocultar.
 
 ---
 
@@ -27,7 +27,13 @@ Cada acción puede tener su propio atajo y alternar entre ámbito **Global** y *
 |---|---|
 | **Alt+M** o **F11** | Maximiza o restaura la ventana de la aplicación |
 | **Ctrl+M** | Minimiza la ventana de la aplicación |
-| **Ctrl+W** | Cierra la ventana (respeta la preferencia de cierre: minimizar a la bandeja, salir o preguntar) |
+| **Alt+F4** | Cierra la ventana (respeta la preferencia de cierre: minimizar a la bandeja, salir o preguntar) |
+
+## Pestañas de artículos
+
+| Atajo | Acción |
+|---|---|
+| **Ctrl+W** | Cierra la pestaña de artículo activa |
 
 ---
 
@@ -51,10 +57,11 @@ Al hacer clic en la tarjeta del artículo activo, se deselecciona y vuelve a la 
 
 | Atajo | Acción |
 |---|---|
+| **Ctrl+F** | Enfoca la búsqueda de artículos o la del historial de notificaciones si ese panel está abierto |
 | **Intro** | Ejecuta la búsqueda cuando la búsqueda instantánea está desactivada |
-| **Escape** | Borra el campo de búsqueda de artículos |
+| **Escape** | Borra el campo de búsqueda activo |
 
-Con **Búsqueda instantánea** activada, los resultados se actualizan mientras escribes. El campo está en la cabecera de la lista de artículos.
+Con **Búsqueda instantánea** activada, los resultados se actualizan mientras escribes. La búsqueda de artículos está en la cabecera de la lista; el panel de historial de notificaciones tiene su propio campo para buscar por título, feed o contenido.
 
 ---
 

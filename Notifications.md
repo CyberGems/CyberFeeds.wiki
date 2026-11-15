@@ -143,6 +143,7 @@ Temporarily suppress all notifications:
 View past notifications:
 - Access via the Notification History panel or the Inbox panel
 - Shows recent notification entries with feed icons and thumbnails when available
+- Search retained history by article title, feed name, or content; press **Ctrl+F** while the panel is open to focus the search field
 - **Progressive batch rendering**: Uses `IntersectionObserver` to render items incrementally in batches (50 to 80 cards). This prevents DOM explosion and UI freezing even with 1,000+ stored notifications.
 - **Adaptive badges**: The top-bar notification badge automatically adopts your active theme accent color. If stored notifications reach the configured history limit, the badge switches to a red limit warning indicator.
 - **Batched event throttling**: Real-time incoming notifications during background feed fetching are throttled with 500ms batching to ensure zero UI lag.

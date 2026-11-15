@@ -45,7 +45,8 @@ CyberFeeds natively supports Reddit feeds:
 ### Reddit Features
 - Subreddit icons and metadata
 - Post flair display
-- Thumbnail preview for link posts
+- Reddit gallery and feed images can supply post previews; missing feed thumbnails can also be recovered from public article metadata, including when feed and article use different domains
+- Posts explicitly removed by Reddit are filtered from incoming feed results
 - Direct comment links
 
 ---

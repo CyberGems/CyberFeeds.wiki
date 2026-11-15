@@ -45,7 +45,8 @@ CyberFeeds admite feeds de Reddit de forma nativa:
 ### Funciones de Reddit
 - Iconos y metadatos del subreddit
 - Etiquetas de las publicaciones
-- Vista previa de miniatura en publicaciones con enlace
+- Las imágenes de galerías y feeds de Reddit pueden servir de vista previa; las miniaturas faltantes también pueden recuperarse de los metadatos públicos del artículo, incluso si el feed y la noticia usan dominios distintos
+- Las publicaciones que Reddit marca como eliminadas se filtran de los resultados entrantes del feed
 - Enlaces directos a los comentarios
 
 ---

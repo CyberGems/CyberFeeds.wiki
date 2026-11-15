@@ -12,12 +12,12 @@ These can work while CyberFeeds is minimized or another application is active. T
 
 | Default | Action | Status |
 |---|---|---|
-| **Alt+S** | Show or hide CyberFeeds | Enabled by default |
+| **Alt+Shift+R** | Show or hide CyberFeeds | Enabled by default |
 | **None** | Open the Notifications panel | Optional, assign a shortcut |
 | **None** | Open Settings | Optional, assign a shortcut |
 | **None** | Fetch feeds now | Optional, assign a shortcut |
 
-Each action can be assigned a shortcut and can be switched between **Global** and **App** scope. The default reset keeps only Show / Hide enabled.
+Each action can be assigned a shortcut. Show / Hide always uses **Global** scope; other configurable actions can use **Global** or **App** scope. Resetting to defaults keeps only Show / Hide enabled.
 
 ---
 
@@ -27,7 +27,13 @@ Each action can be assigned a shortcut and can be switched between **Global** an
 |---|---|
 | **Alt+M** or **F11** | Maximize or restore the application window |
 | **Ctrl+M** | Minimize the application window |
-| **Ctrl+W** | Close window (respects close action preference: minimize to tray, quit, or ask) |
+| **Alt+F4** | Close window (respects the close action preference: minimize to tray, quit, or ask) |
+
+## Article Tabs
+
+| Shortcut | Action |
+|---|---|
+| **Ctrl+W** | Close the active article tab |
 
 ---
 
@@ -51,10 +57,11 @@ Clicking an active/selected article card deselects it and returns to the welcome
 
 | Shortcut | Action |
 |---|---|
+| **Ctrl+F** | Focus article search, or notification history search when that panel is open |
 | **Enter** | Run the search when Instant search is disabled |
-| **Escape** | Clear the article search field |
+| **Escape** | Clear the active search field |
 
-With **Instant search** enabled, results update as you type. The search field is available in the article-list header.
+With **Instant search** enabled, results update as you type. The article search is available in the article-list header; the notification history panel has its own search field for title, feed, or content.
 
 ---
 

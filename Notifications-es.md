@@ -143,6 +143,7 @@ Suprime temporalmente todas las notificaciones:
 Consulta notificaciones anteriores:
 - Accede desde el panel Historial de notificaciones o el panel Bandeja de entrada
 - Muestra las entradas recientes con iconos de fuente y miniaturas cuando hay
+- Busca el historial conservado por título del artículo, nombre del feed o contenido; pulsa **Ctrl+F** con el panel abierto para enfocar el campo
 - **Renderizado progresivo por lotes**: usa `IntersectionObserver` para dibujar los elementos por tandas (de 50 a 80 tarjetas). Así evita que el DOM se dispare y que la interfaz se congele incluso con más de 1000 notificaciones guardadas.
 - **Insignias adaptables**: la insignia de notificaciones de la barra superior adopta el color de acento del tema activo. Si las notificaciones guardadas alcanzan el límite configurado, la insignia pasa a un indicador rojo de aviso.
 - **Limitación de eventos por lotes**: las notificaciones entrantes en tiempo real durante la descarga de fuentes se agrupan con lotes de 500 ms para que la interfaz no se retrase.
