@@ -1,3 +1,5 @@
+**English** · [Español](Notifications-es)
+
 # Notifications
 
 CyberFeeds features a custom notification window that alerts you to new articles with batching, keyword filtering, snooze, and notification history.

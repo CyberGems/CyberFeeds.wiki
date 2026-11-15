@@ -1,3 +1,5 @@
+**English** · [Español](Feed-Management-es)
+
 # Feed Management
 
 CyberFeeds supports universal feed subscription with automatic discovery, Reddit and YouTube integration, and OPML import/export.

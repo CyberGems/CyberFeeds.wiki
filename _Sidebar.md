@@ -1,10 +1,24 @@
 ## CyberFeeds Wiki
 
+<details>
+<summary>Español — índice</summary>
+
+### [Inicio](Home-es)
+
+- [¿Cómo se usa CyberFeeds?](How-Do-You-Use-es)
+- [Gestión de fuentes](Feed-Management-es)
+- [Canales de YouTube](YouTube-es)
+- [Gestión de artículos](Article-Management-es)
+- [Notificaciones](Notifications-es)
+- [Configuración](Settings-es)
+- [Atajos de teclado](Keyboard-Shortcuts-es)
+- [Instalación y configuración](Installation-and-Setup-es)
+- [Preguntas frecuentes](FAQ-es)
+</details>
+
 ### [Home](Home)
 
-**Start Here**
 - [How Do You Use CyberFeeds?](How-Do-You-Use)
-
 - [Feed Management](Feed-Management)
 - [YouTube Channels](YouTube)
 - [Article Management](Article-Management)

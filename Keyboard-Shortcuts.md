@@ -1,3 +1,5 @@
+**English** · [Español](Keyboard-Shortcuts-es)
+
 # Keyboard Shortcuts
 
 Reference for the keyboard controls currently available in CyberFeeds.

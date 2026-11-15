@@ -1,3 +1,5 @@
+**English** · [Español](YouTube-es)
+
 # YouTube Channels
 
 CyberFeeds has **first-class YouTube support**. You can subscribe to any YouTube channel, playlist, or video simply by pasting its URL: no browser extensions, no manual channel ID lookups, and no third-party services required.

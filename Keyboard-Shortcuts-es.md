@@ -1,0 +1,91 @@
+[English](Keyboard-Shortcuts) · **Español**
+
+# Atajos de teclado
+
+Referencia de los controles de teclado disponibles actualmente en CyberFeeds.
+
+---
+
+## Atajos globales
+
+Funcionan aunque CyberFeeds esté minimizado o haya otra aplicación activa. Se configuran en **Configuración → Teclado**.
+
+| Valor por defecto | Acción | Estado |
+|---|---|---|
+| **Alt+S** | Muestra u oculta CyberFeeds | Activado por defecto |
+| **Ninguno** | Abre el panel de Notificaciones | Opcional, asigna un atajo |
+| **Ninguno** | Abre Configuración | Opcional, asigna un atajo |
+| **Ninguno** | Descarga las fuentes ahora | Opcional, asigna un atajo |
+
+Cada acción puede tener su propio atajo y alternar entre ámbito **Global** y **Aplicación**. El restablecimiento por defecto deja activado solo Mostrar / Ocultar.
+
+---
+
+## Controles de ventana
+
+| Atajo | Acción |
+|---|---|
+| **Alt+M** o **F11** | Maximiza o restaura la ventana de la aplicación |
+| **Ctrl+M** | Minimiza la ventana de la aplicación |
+| **Ctrl+W** | Cierra la ventana (respeta la preferencia de cierre: minimizar a la bandeja, salir o preguntar) |
+
+---
+
+## Navegación por la lista de artículos
+
+Cuando la lista principal está activa y no hay ningún modal o panel abierto:
+
+| Atajo | Acción |
+|---|---|
+| **Flecha abajo** | Selecciona el siguiente artículo cargado |
+| **Flecha arriba** | Selecciona el artículo cargado anterior |
+| **Inicio** | Selecciona el primer artículo cargado |
+| **Fin** | Selecciona el último artículo cargado |
+| **Supr** | Mueve el artículo seleccionado a la papelera |
+
+Al hacer clic en la tarjeta del artículo activo, se deselecciona y vuelve a la pantalla de bienvenida.
+
+---
+
+## Búsqueda
+
+| Atajo | Acción |
+|---|---|
+| **Intro** | Ejecuta la búsqueda cuando la búsqueda instantánea está desactivada |
+| **Escape** | Borra el campo de búsqueda de artículos |
+
+Con **Búsqueda instantánea** activada, los resultados se actualizan mientras escribes. El campo está en la cabecera de la lista de artículos.
+
+---
+
+## Visor de artículos
+
+| Atajo | Acción |
+|---|---|
+| **Alt+F** | Abre la barra de búsqueda dentro del artículo |
+| **Intro** / **Shift+Intro** | Coincidencia siguiente / anterior en el artículo activo (también **F3** / **Shift+F3**) |
+| **Intro** o **Espacio** | Reproduce un vídeo de YouTube cuando su control tiene el foco |
+| **Escape** | Cierra la barra de búsqueda, el panel o la barra de selección de texto |
+
+La barra del visor también ofrece botones de búsqueda interna, tamaño de letra, favoritos, compartir, abrir en el navegador y obtener el contenido completo cuando procede.
+
+---
+
+## Formularios y diálogos
+
+| Atajo | Acción |
+|---|---|
+| **Intro** | Ejecuta la acción principal en los formularios Añadir fuente, Añadir carpeta, Editar fuente o Editar carpeta |
+| **Escape** | Cierra el diálogo o panel activo |
+| **Retroceso** o **Supr** | Borra un atajo mientras se está grabando en Configuración → Teclado |
+
+---
+
+## Personalizar los atajos
+
+1. Abre **Configuración → Teclado**.
+2. Haz clic en el campo del atajo de una acción.
+3. Pulsa la tecla o combinación que quieras.
+4. Activa **Global** si debe funcionar cuando CyberFeeds no tiene el foco.
+
+Los cambios se guardan automáticamente. Los conflictos con otra acción configurada se resaltan y **Restablecer valores por defecto** devuelve las asignaciones estándar.

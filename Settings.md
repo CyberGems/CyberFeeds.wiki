@@ -1,3 +1,5 @@
+**English** · [Español](Settings-es)
+
 # Settings
 
 CyberFeeds provides extensive configuration options organized into dedicated categories in the Settings panel.
