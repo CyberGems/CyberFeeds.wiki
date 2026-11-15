@@ -93,6 +93,6 @@ La barra del visor también ofrece botones de búsqueda interna, tamaño de letr
 1. Abre **Configuración → Teclado**.
 2. Haz clic en el campo del atajo de una acción.
 3. Pulsa la tecla o combinación que quieras.
-4. Activa **Global** si debe funcionar cuando CyberFeeds no tiene el foco.
+4. Activa **Global** si debe funcionar cuando CyberFeeds no tiene el foco. La opción permanece desactivada hasta asignar un atajo.
 
 Los cambios se guardan automáticamente. Los conflictos con otra acción configurada se resaltan y **Restablecer valores por defecto** devuelve las asignaciones estándar.

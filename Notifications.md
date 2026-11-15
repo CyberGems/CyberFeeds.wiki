@@ -23,6 +23,8 @@ When new articles are published:
 ### Appearance
 The custom notification window is:
 - Transparent and frameless
+- Follows the selected dark, grayscale, or light app theme
+- Restores its transparent surface after the PC wakes from sleep
 - Positioned on any screen corner
 - Multi-monitor aware
 - Non-intrusive (doesn't steal focus)

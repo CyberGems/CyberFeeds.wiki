@@ -93,6 +93,6 @@ The viewer toolbar also provides buttons for in-article search, font size, starr
 1. Open **Settings → Keyboard**.
 2. Click the shortcut field for an action.
 3. Press the desired key or combination.
-4. Toggle **Global** if it should work while CyberFeeds is unfocused.
+4. Toggle **Global** if it should work while CyberFeeds is unfocused. This option stays disabled until a shortcut is assigned.
 
 Changes are saved automatically. Conflicts with another configured action are highlighted, and **Reset to Defaults** restores the standard assignments.

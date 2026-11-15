@@ -97,7 +97,7 @@ CyberFeeds provides extensive configuration options organized into dedicated cat
 ### Theme Application
 - Themes apply immediately across all panels and dialogs
 - Custom CSS variables per theme
-- Reader follows the selected app theme
+- Reader and notification cards follow the selected app theme
 
 ---
 

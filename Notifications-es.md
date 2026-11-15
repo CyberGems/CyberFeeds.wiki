@@ -23,6 +23,8 @@ Cuando se publican artículos nuevos:
 ### Apariencia
 La ventana de notificaciones personalizada es:
 - Transparente y sin marco
+- Sigue el tema oscuro, Gris o Claro de la aplicación
+- Recupera su fondo transparente al volver de la suspensión del PC
 - Colocable en cualquier esquina de la pantalla
 - Compatible con varios monitores
 - Poco intrusiva (no roba el foco)

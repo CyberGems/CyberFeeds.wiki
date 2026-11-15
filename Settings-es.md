@@ -97,7 +97,7 @@ CyberFeeds ofrece numerosas opciones organizadas en categorías dentro del panel
 ### Aplicación del tema
 - Los temas se aplican al instante en todos los paneles y diálogos
 - Variables CSS personalizadas por tema
-- El lector sigue el tema elegido en la aplicación
+- El lector y las tarjetas de notificación siguen el tema elegido en la aplicación
 
 ---
 
