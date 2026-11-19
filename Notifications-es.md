@@ -118,24 +118,24 @@ IA, aprendizaje automático  → Avisar de "IA" o "aprendizaje automático"
 ## Posponer
 
 ### Posponer todas las notificaciones
-Suprime temporalmente todas las notificaciones:
-- Haz clic en **Posponer** en la ventana de notificaciones
-- O usa el atajo de posposición
-- Elige la duración: 15 min, 30 min, 1 h, 2 h, 4 h
+La tarjeta de notificaciones tiene un único botón **Posponer**: un clic silencia todos los avisos durante la duración configurada en Configuración.
+- El botón lleva la duración configurada, por ejemplo **Pausar 30m**, y su información emergente dice *Pausar notificaciones durante 30m*
+- No hay menú de duraciones en la tarjeta: la duración se elige una vez en Configuración y la reutiliza cada posposición
 
 ### Duración de la posposición
+**Configuración → Notificaciones → Duración de posponer** es un único desplegable que fija la duración usada por el botón: 15m, 30m, 1h, 2h, 4h, 8h o 24h. El valor predeterminado es 30m.
+
 | Opción | Descripción |
 |---|---|
-| **15 minutos** | Pausa breve |
-| **30 minutos** | Descanso corto |
-| **1 hora** | Reunión o trabajo |
-| **2 horas** | Concentración prolongada |
-| **4 horas** | Media jornada |
+| **15m / 30m** | Pausa breve |
+| **1h / 2h** | Reunión o trabajo concentrado |
+| **4h / 8h** | Media jornada o un turno completo |
+| **24h** | Un día entero |
 
 ### Estado de la posposición
-- La posposición no aparece en el menú de la bandeja: se gestiona desde la ventana de notificaciones y **Configuración → Notificaciones**
-- Tiempo restante visible
-- Puedes cancelarla cuando quieras
+- La posposición silencia los avisos y el sonido mientras las entradas nuevas siguen llegando al historial y a la deduplicación
+- Pulsar el botón otra vez inicia una pausa nueva desde ese momento
+- La pausa no aparece en el menú de la bandeja: vive en la ventana de notificaciones y en **Configuración → Notificaciones**, y termina sola cuando se cumple el tiempo
 
 ---
 

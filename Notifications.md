@@ -118,24 +118,24 @@ AI, machine learning  → Notify for "AI" or "machine learning"
 ## Snooze
 
 ### Snooze All Notifications
-Temporarily suppress all notifications:
-- Click **Snooze** in notification window
-- Or use the snooze shortcut
-- Choose duration: 15min, 30min, 1hr, 2hr, 4hr
+The notification card has a single **Snooze** button: one click pauses every popup for the length configured in Settings.
+- The button carries the configured length, for example **Snooze 30m**, and its tooltip reads *Pause notifications for 30m*
+- There is no duration menu on the card: the length is chosen once in Settings and reused by every snooze
 
 ### Snooze Duration
+**Settings → Notifications → Snooze duration** is a single dropdown that sets the length used by the button: 15m, 30m, 1h, 2h, 4h, 8h or 24h. The default is 30m.
+
 | Option | Description |
 |---|---|
-| **15 minutes** | Brief pause |
-| **30 minutes** | Short break |
-| **1 hour** | Meeting/work |
-| **2 hours** | Extended focus |
-| **4 hours** | Half day |
+| **15m / 30m** | Brief pause |
+| **1h / 2h** | Meeting or focused work |
+| **4h / 8h** | Half a day or a full shift |
+| **24h** | A whole day |
 
 ### Snooze Status
-- Snooze suppresses popups and sounds while new entries keep landing in the history and deduplication
-- The pause length is the single **Snooze duration** set in Settings → Notifications (30 minutes by default)
-- Snoozing again replaces the current pause; the state is not shown in the tray menu
+- Snooze suppresses popups and sound while new entries keep landing in the history and deduplication
+- Pressing the button again starts a fresh pause from that moment
+- The pause is not shown in the tray menu: it lives in the notification window and in Settings → Notifications, and it ends by itself when the time is up
 
 ---
 
