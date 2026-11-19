@@ -133,7 +133,7 @@ Suprime temporalmente todas las notificaciones:
 | **4 horas** | Media jornada |
 
 ### Estado de la posposición
-- Indicador de posposición en la bandeja del sistema
+- La posposición no aparece en el menú de la bandeja: se gestiona desde la ventana de notificaciones y **Configuración → Notificaciones**
 - Tiempo restante visible
 - Puedes cancelarla cuando quieras
 
@@ -158,7 +158,7 @@ Consulta notificaciones anteriores:
 | **Ilimitado** | Pon el límite en Ilimitado para conservar todo el historial |
 
 ### Historial en la bandeja
-El menú de la bandeja del sistema incluye un submenú **Notificaciones recientes** sincronizado en tiempo real. Selecciona un elemento para abrir su artículo o elige **Ver todas las notificaciones** para abrir el panel completo.
+El menú de la bandeja no tiene submenú de notificaciones: no hay ninguna entrada **Notificaciones recientes** ni una acción **Ver todas las notificaciones**. El historial vive en el panel de historial y en la ventana de notificaciones, mientras que el menú de la bandeja se limita a la ventana de la app, los feeds, la configuración, la ayuda, la lista de la suite y salir.
 
 ---
 

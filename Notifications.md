@@ -133,9 +133,9 @@ Temporarily suppress all notifications:
 | **4 hours** | Half day |
 
 ### Snooze Status
-- Snooze indicator in system tray
-- Time remaining shown
-- Cancel snooze anytime
+- Snooze suppresses popups and sounds while new entries keep landing in the history and deduplication
+- The pause length is the single **Snooze duration** set in Settings → Notifications (30 minutes by default)
+- Snoozing again replaces the current pause; the state is not shown in the tray menu
 
 ---
 
@@ -158,7 +158,7 @@ View past notifications:
 | **Unlimited** | Set the limit to Unlimited to keep all history items |
 
 ### Tray History
-The system-tray menu includes a real-time synchronized **Recent notifications** submenu. Select an item to open its article, or choose **View all notifications** to open the full history panel.
+The tray menu has no notification submenu: there is no **Recent notifications** entry and no **View all notifications** action. The history lives in the history panel and the notification window, while the tray menu is limited to the app window, feeds, settings, help, the suite list and exit.
 
 ---
 
