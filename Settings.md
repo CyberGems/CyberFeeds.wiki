@@ -74,16 +74,14 @@ CyberFeeds provides extensive configuration options organized into dedicated cat
 ---
 
 ### Backup & Data
+
+Backups, restore and OPML import/export are documented in [Backup](Backup).
+
 | Setting | Description |
 |---|---|
-| **OPML Import/Export** | Import or export feeds with folder structures preserved |
-| **Scheduled Automatic Backups** | Automated periodic backups with rotation management |
-| **Global Backup & Restore** | Export or import complete configuration (feeds, folders, starred articles, settings) |
 | **Maintenance** | Database optimization and automatic cleanup of read articles |
 | **Storage & Diagnostics** | Open local data folder and view library storage |
 | **Danger Zone** | Reset settings to defaults or delete all feeds |
-
----
 
 ## Themes
 
@@ -104,22 +102,8 @@ CyberFeeds provides extensive configuration options organized into dedicated cat
 ## Data Management
 
 ### Backup
-Create a full backup of your data:
-1. Go to Settings → Backup & Data → **Backup**
-2. Choose save location
-3. Backup includes: feeds, articles, settings
 
-### Restore
-Restore from a backup:
-1. Go to Settings → Backup & Data → **Restore**
-2. Select backup file
-3. App restarts with restored data
-
-### OPML Import/Export
-| Action | Description |
-|---|---|
-| **Import OPML** | Add feeds from another reader |
-| **Export OPML** | Export feeds for backup/transfer |
+Automatic backups, full backup and restore, and OPML import/export are documented in [Backup](Backup).
 
 ### Cleanup & Storage Maintenance
 | Setting | Description |

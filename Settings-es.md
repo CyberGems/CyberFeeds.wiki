@@ -74,16 +74,14 @@ CyberFeeds ofrece numerosas opciones organizadas en categorías dentro del panel
 ---
 
 ### Copias y datos
+
+Las copias, la restauración y la importación/exportación OPML están documentadas en [Copias de seguridad](Backup-es).
+
 | Opción | Descripción |
 |---|---|
-| **Importar/exportar OPML** | Importa o exporta fuentes conservando la estructura de carpetas |
-| **Copias automáticas programadas** | Copias periódicas automatizadas con rotación |
-| **Copia y restauración global** | Exporta o importa la configuración completa (fuentes, carpetas, favoritos, ajustes) |
 | **Mantenimiento** | Optimización de la base de datos y limpieza automática de artículos leídos |
-| **Almacenamiento y diagnóstico** | Abre la carpeta de datos local y consulta el espacio de la biblioteca |
+| **Almacenamiento y diagnóstico** | Abre la carpeta de datos local y muestra el almacenamiento de la biblioteca |
 | **Zona de peligro** | Restablece los ajustes o elimina todas las fuentes |
-
----
 
 ## Temas
 
@@ -104,22 +102,8 @@ CyberFeeds ofrece numerosas opciones organizadas en categorías dentro del panel
 ## Gestión de datos
 
 ### Copia de seguridad
-Crea una copia completa de tus datos:
-1. Ve a Configuración → Copias y datos → **Copia de seguridad**
-2. Elige la ubicación de guardado
-3. La copia incluye: fuentes, artículos y ajustes
 
-### Restaurar
-Restaura desde una copia de seguridad:
-1. Ve a Configuración → Copias y datos → **Restaurar**
-2. Selecciona el archivo de la copia
-3. La aplicación se reinicia con los datos restaurados
-
-### Importar/exportar OPML
-| Acción | Descripción |
-|---|---|
-| **Importar OPML** | Añade fuentes de otro lector |
-| **Exportar OPML** | Exporta fuentes para copia o migración |
+Las copias automáticas, la copia completa y la restauración, y la importación/exportación OPML están documentadas en [Copias de seguridad](Backup-es).
 
 ### Limpieza y mantenimiento del almacenamiento
 | Opción | Descripción |

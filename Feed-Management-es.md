@@ -117,26 +117,7 @@ Haz clic derecho en una fuente para ver las opciones:
 
 ## Importación y exportación OPML
 
-### Importar OPML
-Importa fuentes de otro lector de RSS:
-1. Ve a Configuración → Datos → **Importar OPML**
-2. Selecciona el archivo `.opml`
-3. Se conserva la estructura de carpetas
-4. Se detectan las fuentes duplicadas
-
-### Exportar OPML
-Exporta tus fuentes para hacer una copia o migrarlas:
-1. Ve a Configuración → Datos → **Exportar OPML**
-2. Elige la ubicación de guardado
-3. Se exportan todas las fuentes y carpetas
-
-### Formato OPML
-Formato estándar OPML 2.0:
-- Compatible con los principales lectores de RSS
-- Conserva la estructura de carpetas
-- Incluye las URL y los títulos de las fuentes
-
----
+La importación y exportación OPML están documentadas en [Copias de seguridad](Backup-es).
 
 ## Sondeo en segundo plano
 

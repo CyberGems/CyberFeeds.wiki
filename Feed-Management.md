@@ -117,26 +117,7 @@ Right-click a feed for options:
 
 ## OPML Import/Export
 
-### Import OPML
-Import feeds from another RSS reader:
-1. Go to Settings → Data → **Import OPML**
-2. Select the `.opml` file
-3. Folder structure is preserved
-4. Duplicate feeds are detected
-
-### Export OPML
-Export your feeds for backup or transfer:
-1. Go to Settings → Data → **Export OPML**
-2. Choose save location
-3. All feeds and folders are exported
-
-### OPML Format
-Standard OPML 2.0 format:
-- Compatible with all major RSS readers
-- Preserves folder structure
-- Includes feed URLs and titles
-
----
+OPML import and export are documented in [Backup](Backup).
 
 ## Background Polling
 
