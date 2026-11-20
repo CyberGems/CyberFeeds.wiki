@@ -25,9 +25,10 @@ Each action can be assigned a shortcut. Show / Hide always uses **Global** scope
 
 | Shortcut | Action |
 |---|---|
-| **Alt+M** or **F11** | Maximize or restore the application window |
-| **Ctrl+M** | Minimize the application window |
-| **Alt+F4** | Close window (respects the close action preference: minimize to tray, quit, or ask) |
+| **Win+Up** | Maximize or restore the application window (Windows gesture) |
+| **Win+Down** | Minimize the application window (Windows gesture) |
+| **Alt+M** | Open the title-bar More menu |
+| **Alt+F4** | Close the app, even when the X is set to minimize to the tray |
 
 ## Article Tabs
 
