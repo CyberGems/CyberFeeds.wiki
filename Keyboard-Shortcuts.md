@@ -34,6 +34,8 @@ Each action can be assigned a shortcut. Show / Hide always uses **Global** scope
 | Shortcut | Action |
 |---|---|
 | **Ctrl+W** | Close the active article tab |
+| **Ctrl+Tab** | Switch to the next open article tab |
+| **Ctrl+Shift+Tab** | Switch to the previous open article tab |
 
 ---
 

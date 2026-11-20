@@ -12,31 +12,30 @@ CyberFeeds ofrece numerosas opciones organizadas en categorías dentro del panel
 | Opción | Descripción |
 |---|---|
 | **Idioma** | Idioma de la interfaz: inglés o español |
-| **Personalización** | Configura el nombre mostrado, déjalo vacío para saludos genéricos o usa el título de usuario por defecto |
-| **Vista previa del asistente de bienvenida** | Reabre el asistente del primer inicio; aplica idioma y tema en vivo sin añadir fuentes |
-| **Saludos de bienvenida** | Activa el ticker dinámico en la barra de título y la pantalla de bienvenida |
-| **Intervalo de sondeo** | Frecuencia de comprobación de artículos nuevos en las fuentes (por defecto: 15 minutos) |
-| **Retardo de descarga al iniciar** | Espera antes de la primera descarga al abrir (inmediata, 5 s, 10 s, 15 s) |
+| **Personalización y bienvenida** | Configura **Tu nombre**, déjalo vacío para saludos genéricos o usa el título de usuario por defecto |
+| **Asistente de bienvenida** | Reabre el asistente del primer inicio; aplica idioma y tema en vivo sin añadir fuentes |
+| **Mostrar saludos de bienvenida** | Activa el ticker dinámico en la barra de título y la pantalla de bienvenida |
+| **Comprobar artículos nuevos cada** | Frecuencia de comprobación de artículos nuevos en las fuentes (por defecto: 15 minutos) |
+| **Buscar artículos al iniciar con retraso** | Espera antes de la primera descarga: inmediata, 5, 10, 15 (predeterminado), 30 segundos, 1, 2 o 5 minutos |
 | **Sondear solo sin foco** | Pausa las descargas en segundo plano mientras lees para conservar la posición de la lista |
 | **Búsqueda instantánea** | Busca artículos mientras escribes o exige pulsar Intro |
 | **Barra flotante de selección** | Muestra Buscar, Copiar y Traducir al seleccionar texto del artículo |
-| **Reproducir YouTube en la app** | Alterna el reproductor incrustado o la apertura en el navegador predeterminado |
-| **Navegador externo** | Detecta los navegadores instalados (Chrome, Edge, Firefox, Brave, Opera, Vivaldi) o configura un ejecutable personalizado |
+| **Reproducir videos de YouTube en CyberFeeds** | Incrusta y reproduce videos de YouTube en el lector automáticamente; desactivado por defecto |
+| **Los enlaces externos se abren en** | **Predeterminado del sistema**, **Navegador personalizado**, uno de los navegadores detectados (Chrome, Edge, Firefox, Brave, Opera, Vivaldi) u **Otro (explorar…)** |
 | **Abrir artículos en pestañas** | Alterna entre pestañas independientes o la lectura directa en el panel lector |
 | **Pestañas al iniciar** | Restaura las pestañas de la sesión anterior o empieza limpio (desactivado si el modo de pestañas está apagado) |
 | **Iniciar con Windows** | Se abre al iniciar sesión |
 | **Iniciar minimizado** | Arranca en la bandeja del sistema (requiere inicio automático) |
-| **Minimizar a la bandeja** | Minimiza la ventana a la bandeja al cerrar |
-| **Aviso del botón de cerrar** | Elige entre minimizar a la bandeja, salir o preguntar cada vez |
+| **Minimizar en la bandeja al cerrar** | Al cerrar, oculta la ventana en la bandeja; activado por defecto. **Restablecer aviso al cerrar** borra la respuesta recordada para que vuelva a aparecer la pregunta del primer cierre |
 
 ---
 
 ### Apariencia
 | Opción | Descripción |
 |---|---|
-| **Tema** | CyberFeeds (oscuro), Escala de grises (monocromo), Claro |
+| **Tema** | CyberFeeds (oscuro), Gris (monocromo), Claro |
 | **Diseño** | 3 paneles, 2 paneles, 1 panel, división horizontal |
-| **Mostrar miniaturas** | Muestra las imágenes destacadas en la lista de artículos |
+| **Mostrar imagen destacada** | Muestra las miniaturas de los artículos en la lista |
 | **Escala de la interfaz** | Zoom general de la aplicación (disponible en Configuración y en la pantalla de bienvenida) |
 | **Tamaño de letra de la barra lateral** | Control independiente para la barra lateral |
 | **Tamaño de letra de la lista** | Control independiente para la lista de artículos |

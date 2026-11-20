@@ -34,6 +34,8 @@ Cada acción puede tener su propio atajo. Mostrar / Ocultar siempre usa el ámbi
 | Atajo | Acción |
 |---|---|
 | **Ctrl+W** | Cierra la pestaña de artículo activa |
+| **Ctrl+Tab** | Cambia a la siguiente pestaña de artículo abierta |
+| **Ctrl+Shift+Tab** | Cambia a la pestaña de artículo anterior |
 
 ---
 

@@ -12,31 +12,31 @@ CyberFeeds provides extensive configuration options organized into dedicated cat
 | Setting | Description |
 |---|---|
 | **Language** | Interface language: English or Spanish |
-| **Personalization** | Configure display name, leave blank for greeting-only mode, or use default user title |
-| **Welcome wizard preview** | Reopen the first-run welcome wizard; applies language and theme live, adds no feeds |
-| **Welcoming greetings** | Toggle dynamic status ticker in the titlebar and welcome screen |
+| **Personalization & Welcome** | Configure **Your name**, leave it empty for greeting-only mode, or use the default user title |
+| **Welcome wizard** | **Preview the welcome wizard** reopens the first-run tour; it applies language and theme live and adds no feeds |
+| **Show welcoming greetings** | Toggle the dynamic status ticker in the titlebar and welcome screen |
 | **Polling interval** | Frequency for checking new articles across feeds (default: 15 minutes) |
-| **Startup fetch delay** | Delay before first fetch when launching (immediately, 5s, 10s, 15s) |
+| **Startup fetch delay** | Delay before the first fetch: immediately, 5, 10, 15 (default), 30 seconds, 1, 2 or 5 minutes |
 | **Poll only when unfocused** | Pauses background fetches while reading to preserve list position |
 | **Instant search** | Search articles while typing or require pressing Enter |
 | **Floating selection toolbar** | Show Search, Copy, and Translate flyout when selecting article text |
-| **Play YouTube in-app** | Toggle embedded YouTube player or open directly in default browser |
-| **External browser** | Auto-detect installed browsers (Chrome, Edge, Firefox, Brave, Opera, Vivaldi) or configure a custom executable |
+| **Auto-play YouTube videos in CyberFeeds** | Embed and play YouTube videos in the reader automatically; off by default |
+| **External links open in** | **System default**, **Custom browser**, one of the detected browsers (Chrome, Edge, Firefox, Brave, Opera, Vivaldi) or **Other (browse…)** |
 | **Open articles in tabs** | Toggle opening articles in independent tabs or viewing directly in the reader pane |
 | **Article tabs startup** | Restore previous session tabs or start clean (disabled when tab mode is off) |
 | **Auto-start with Windows** | Launch at sign-in |
 | **Start minimized** | Start in system tray (requires Auto-start) |
 | **Minimize to tray** | Minimize window to tray on close |
-| **Close button prompt** | Choose between minimizing to tray, quitting, or asking each time |
+| **Minimize to tray on close** | Closing hides the window in the tray; on by default. **Reset close prompt** clears the remembered answer so the first-close question appears again |
 
 ---
 
 ### Appearance
 | Setting | Description |
 |---|---|
-| **Theme** | CyberFeeds (dark), Grayscale (monochrome), Light (Claro) |
+| **Theme** | CyberFeeds (dark), Gray (monochrome), Light |
 | **Layout** | 3-panel, 2-panel, 1-panel, horizontal-split |
-| **Show thumbnails** | Toggle article featured images in the article list |
+| **Show featured image** | Toggle article thumbnails in the article list |
 | **Interface scale** | Overall application zoom factor (accessible in Settings and Welcome screen) |
 | **Sidebar font size** | Independent sidebar font size control |
 | **List font size** | Independent article list font size control |
@@ -89,8 +89,8 @@ Backups, restore and OPML import/export are documented in [Backup](Backup).
 | Theme | Description |
 |---|---|
 | **CyberFeeds** | Default high-contrast dark theme |
-| **Grayscale** | Distraction-free monochrome dark theme |
-| **Light** | Crisp, warm daylight theme (Claro) |
+| **Gray** | Distraction-free monochrome dark theme |
+| **Light** | Crisp, warm daylight theme |
 
 ### Theme Application
 - Themes apply immediately across all panels and dialogs
