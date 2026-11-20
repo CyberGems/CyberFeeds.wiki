@@ -152,7 +152,11 @@ Es normal en las versiones nuevas hasta que Windows les dé reputación suficien
 - Ejecuta el Doctor de fuentes desde la barra lateral o Configuración → Mantenimiento
 
 ### Los feeds de YouTube fallan con HTTP 404
-Los servidores de Google para los feeds RSS de YouTube (`https://www.youtube.com/feeds/videos.xml`) tienen una ventana de mantenimiento diaria recurrente, normalmente entre las **05:00 y las 08:00 UTC**. Durante esa ventana, YouTube devuelve HTTP 404 (No encontrado) para todos los feeds de canal de toda la plataforma. Si te encuentras con este error, inténtalo fuera de esa franja. CyberFeeds volverá a sincronizar automáticamente cuando el servicio de YouTube esté disponible.
+Los servidores de Google para los feeds RSS de YouTube (`https://www.youtube.com/feeds/videos.xml`) tienen una ventana de mantenimiento diaria recurrente, normalmente entre las **05:00 y las 08:00 UTC**.
+
+- Durante esa ventana, YouTube devuelve HTTP 404 (No encontrado) para todos los feeds de canal de toda la plataforma.
+- Si te encuentras con este error, inténtalo fuera de esa franja.
+- CyberFeeds volverá a sincronizar automáticamente cuando el servicio de YouTube esté disponible.
 
 ### No aparecen las notificaciones
 - Comprueba si las notificaciones están activadas en Configuración
