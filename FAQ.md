@@ -138,6 +138,10 @@ Some features connect to external services when you use them:
 - Settings and preferences
 - Notification history
 
+### Privacy policy
+
+The full per-app statement, including the list of automatic connections and how to disable them, is in [PRIVACY.md](https://github.com/CyberGems/CyberFeeds/blob/main/PRIVACY.md). The suite-wide statement is at [cybergems.org/privacy](https://cybergems.org/privacy).
+
 ---
 
 ## Troubleshooting
@@ -201,3 +205,4 @@ UI strings are in `src/shared/translations.ts`. Submit a PR with your translatio
 
 ### How can I donate?
 See the [Donate section](https://github.com/CyberGems/CyberFeeds#%EF%B8%8F-donate) on the main README.
+

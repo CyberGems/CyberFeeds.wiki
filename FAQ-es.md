@@ -138,6 +138,10 @@ Algunas funciones se conectan a servicios externos cuando las usas:
 - Ajustes y preferencias
 - Historial de notificaciones
 
+### Política de privacidad
+
+La declaración completa de la app, con la lista de conexiones automáticas y cómo desactivarlas, está en [PRIVACY.es.md](https://github.com/CyberGems/CyberFeeds/blob/main/PRIVACY.es.md). La declaración general de la suite está en [cybergems.org/es/privacy](https://cybergems.org/es/privacy).
+
 ---
 
 ## Resolución de problemas
@@ -201,3 +205,4 @@ Los textos de la interfaz están en `src/shared/translations.ts`. Envía una sol
 
 ### ¿Cómo puedo donar?
 Consulta la [sección Donar](https://github.com/CyberGems/CyberFeeds#%EF%B8%8F-donate) del README principal.
+
