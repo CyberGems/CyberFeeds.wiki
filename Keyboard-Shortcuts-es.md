@@ -6,6 +6,8 @@ Referencia de los controles de teclado disponibles actualmente en CyberFeeds.
 
 ---
 
+**Los atajos de ventana usan un modificador más una tecla.** Las combinaciones de dos modificadores quedan para los atajos que funcionan desde cualquier aplicación, salvo las que Windows usa desde siempre para esa acción: dentro de la ventana, la única es **Ctrl+Mayús+Tab**, la forma habitual de retroceder entre pestañas. Los atajos globales de esta página sí pueden usar dos modificadores porque siguen funcionando con CyberFeeds en segundo plano.
+
 ## Atajos globales
 
 Funcionan aunque CyberFeeds esté minimizado o haya otra aplicación activa. Se configuran en **Configuración → Teclado**.

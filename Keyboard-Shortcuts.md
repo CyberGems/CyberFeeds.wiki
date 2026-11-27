@@ -6,6 +6,8 @@ Reference for the keyboard controls currently available in CyberFeeds.
 
 ---
 
+**Window shortcuts use one modifier plus a key.** Two-modifier combinations are reserved for hotkeys that work from any app, apart from the ones Windows has always used for that action: inside the window, the only one is **Ctrl+Shift+Tab**, the familiar way to step back through tabs. The global hotkeys on this page can use two modifiers because they keep working while CyberFeeds is in the background.
+
 ## Global Hotkeys
 
 These can work while CyberFeeds is minimized or another application is active. They are configured in **Settings → Keyboard**.
