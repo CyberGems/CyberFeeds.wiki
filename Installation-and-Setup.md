@@ -46,7 +46,7 @@ To continue:
 
 The first time CyberFeeds starts with an empty library, a short welcome wizard guides you through:
 
-1. **Language**: switch between English and Spanish instantly
+1. **Language**: pick English, Spanish, German, French, Italian or Portuguese (Brazil)
 2. **Theme**: Dark, Grayscale, or Light, applied live as you pick
 3. **First feeds**: paste any feed URL, pick suggestions (CyberFeeds releases, r/technology, TED, BBC News, GitHub Blog), or import an OPML backup
 

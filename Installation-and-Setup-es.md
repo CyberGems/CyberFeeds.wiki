@@ -46,7 +46,7 @@ Para continuar:
 
 La primera vez que CyberFeeds arranca con la biblioteca vacía, un breve asistente de bienvenida te guía por:
 
-1. **Idioma**: cambia entre inglés y español al instante
+1. **Idioma**: elige entre inglés, español, alemán, francés, italiano o portugués (Brasil)
 2. **Tema**: Oscuro, Escala de grises o Claro, aplicado en vivo mientras eliges
 3. **Primeras fuentes**: pega cualquier URL de feed, elige sugerencias (versiones de CyberFeeds, r/technology, TED, BBC News, GitHub Blog) o importa una copia OPML
 
