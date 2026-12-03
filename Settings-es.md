@@ -11,7 +11,7 @@ CyberFeeds ofrece numerosas opciones organizadas en categorías dentro del panel
 ### General
 | Opción | Descripción |
 |---|---|
-| **Idioma** | Idioma de la interfaz: inglés, español, alemán, francés, italiano o portugués (Brasil). La redacción en inglés y español está revisada por el mantenedor; las otras cuatro cubren todas las claves y pasan las comprobaciones automáticas, pero aún no tienen un revisor nativo registrado, así que considera su redacción sin verificar |
+| **Idioma** | Idioma de la interfaz: inglés, español, alemán, francés, italiano o portugués (Brasil). Todos los idiomas cubren todas las claves y pasan las comprobaciones automáticas |
 | **Personalización y bienvenida** | Configura **Tu nombre**, déjalo vacío para saludos genéricos o usa el título de usuario por defecto |
 | **Asistente de bienvenida** | Reabre el asistente del primer inicio; aplica idioma y tema en vivo sin añadir fuentes |
 | **Mostrar saludos de bienvenida** | Activa el ticker dinámico en la barra de título y la pantalla de bienvenida |

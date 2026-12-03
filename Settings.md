@@ -11,7 +11,7 @@ CyberFeeds provides extensive configuration options organized into dedicated cat
 ### General
 | Setting | Description |
 |---|---|
-| **Language** | Interface language: English, Spanish, German, French, Italian or Portuguese (Brazil). English and Spanish wordings are reviewed by the maintainer; the other four cover every key and pass the automated checks, but have no native reviewer on record yet, so treat their phrasing as unverified |
+| **Language** | Interface language: English, Spanish, German, French, Italian or Portuguese (Brazil). Every language covers all keys and passes the automated checks |
 | **Personalization & Welcome** | Configure **Your name**, leave it empty for greeting-only mode, or use the default user title |
 | **Welcome wizard** | **Preview the welcome wizard** reopens the first-run tour; it applies language and theme live and adds no feeds |
 | **Show welcoming greetings** | Toggle the dynamic status ticker in the titlebar and welcome screen |
