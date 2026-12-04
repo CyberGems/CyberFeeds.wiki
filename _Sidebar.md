@@ -7,6 +7,7 @@
 
 **Primeros pasos**
 - [¿Cómo se usa CyberFeeds?](How-Do-You-Use-es)
+- [Idiomas y localización](Languages-and-Localization-es)
 
 **Fuentes y artículos**
 - [Gestión de fuentes](Feed-Management-es)
@@ -31,6 +32,7 @@
 
 **Getting Started**
 - [How Do You Use CyberFeeds?](How-Do-You-Use)
+- [Languages and localization](Languages-and-Localization)
 
 **Feeds & Articles**
 - [Feed Management](Feed-Management)
