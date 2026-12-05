@@ -1,55 +1,55 @@
-## CyberFeeds Wiki
+# CyberFeeds Wiki
 
 <details>
 <summary>Español — índice</summary>
 
-### [Inicio](Home-es)
+## [Inicio](Home-es)
 
-**Primeros pasos**
+# Primeros pasos
 - [¿Cómo se usa CyberFeeds?](How-Do-You-Use-es)
 - [Idiomas y localización](Languages-and-Localization-es)
 
-**Fuentes y artículos**
+# Fuentes y artículos
 - [Gestión de fuentes](Feed-Management-es)
 - [Canales de YouTube](YouTube-es)
 - [Gestión de artículos](Article-Management-es)
 
-**Notificaciones**
+# Notificaciones
 - [Notificaciones](Notifications-es)
 
-**Configuración**
+# Configuración
 - [Configuración](Settings-es)
 - [Bandeja del sistema](System-Tray-es)
 - [Copias de seguridad](Backup-es)
 - [Atajos de teclado](Keyboard-Shortcuts-es)
 - [Instalación y configuración](Installation-and-Setup-es)
 
-**Referencia**
+# Referencia
 - [Preguntas frecuentes](FAQ-es)
 </details>
 
-### [Home](Home)
+## [Home](Home)
 
-**Getting Started**
+# Getting Started
 - [How Do You Use CyberFeeds?](How-Do-You-Use)
 - [Languages and localization](Languages-and-Localization)
 
-**Feeds & Articles**
+# Feeds & Articles
 - [Feed Management](Feed-Management)
 - [YouTube Channels](YouTube)
 - [Article Management](Article-Management)
 
-**Notifications**
+# Notifications
 - [Notifications](Notifications)
 
-**Configuration**
+# Configuration
 - [Settings](Settings)
 - [System Tray](System-Tray)
 - [Backup](Backup)
 - [Keyboard Shortcuts](Keyboard-Shortcuts)
 - [Installation & Setup](Installation-and-Setup)
 
-**Reference**
+# Reference
 - [FAQ](FAQ)
 
 ---
