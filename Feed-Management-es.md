@@ -151,7 +151,7 @@ El Doctor de fuentes diagnostica problemas:
 - Muestra el último error devuelto por una fuente
 
 ### Usar el Doctor de fuentes
-1. Abre **Doctor de fuentes** desde la barra lateral o Configuración → Mantenimiento
+1. Abre **Doctor de fuentes** desde la barra lateral, el menú Más de la barra de título o Configuración → Respaldo y Datos → Almacenamiento y diagnóstico
 2. Haz clic en **Iniciar análisis** para probar todas las fuentes suscritas
 3. Los resultados muestran los problemas encontrados
 4. Elimina una fuente directamente desde un resultado con error si ya no la quieres

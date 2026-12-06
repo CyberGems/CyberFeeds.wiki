@@ -15,7 +15,7 @@ CyberFeeds is a free, open-source RSS/Atom feed reader for Windows. It allows yo
 Yes. CyberFeeds is completely free and open source under the GPLv3 license. There are no paid features, ads, or tracking. You can help keep it free [here](https://github.com/CyberGems/CyberFeeds#%EF%B8%8F-donate).
 
 ### What platforms are supported?
-CyberFeeds is built with Electron and primarily targets Windows. macOS and Linux builds are possible but the primary focus is Windows.
+CyberFeeds currently publishes Windows x64 builds only. macOS and Linux targets exist in the packaging config but are not part of CI or releases.
 
 ### Does CyberFeeds work offline?
 Yes. CyberFeeds stores all data locally and can read cached articles offline. Feed fetching, full-content extraction, translation, and YouTube playback require an internet connection.
@@ -36,15 +36,15 @@ Yes. Enter `r/subreddit` or `u/username` in the Add Feed dialog. CyberFeeds uses
 Yes. Paste a YouTube channel, playlist, or video URL (for example, `youtube.com/@ChannelName`) into the Add Feed dialog. CyberFeeds resolves it to the RSS feed and lets you play video articles inside the reader; no browser extensions or manual channel ID lookups are needed. See [YouTube Channels](YouTube) for details.
 
 ### Can I choose whether YouTube videos open in CyberFeeds or in my web browser?
-Yes. In **Settings → Reading Preferences**, toggle **Play YouTube videos in-app**. When enabled, clicking the play button on an article thumbnail plays the video directly inside the article viewer (starting paused to avoid sudden sound). When disabled, clicking it launches the video directly in your default web browser.
+Yes. In **Settings → General → Auto-play YouTube videos in CyberFeeds**, toggle that option. When enabled, clicking the play button on an article thumbnail plays the video directly inside the article viewer (starting paused to avoid sudden sound). When disabled, clicking it launches the video directly in your default web browser.
 
 ### How do I import feeds from another reader?
 1. Export an OPML file from your old reader
-2. In CyberFeeds: Settings → Data → Import OPML
+2. In CyberFeeds: Settings → Backup & Data → Import OPML
 3. All feeds and folders are imported
 
 ### What is Feeds Doctor?
-Feeds Doctor diagnoses feed issues like broken URLs, redirect problems, and SSL errors. Open it from the sidebar or Settings → Maintenance, then start a scan.
+Feeds Doctor diagnoses feed issues like broken URLs, redirect problems, and SSL errors. Open it from the sidebar, the title-bar More menu, or Settings → Backup & Data → Storage & Diagnostics, then start a scan.
 
 ### Can I organize feeds into folders?
 Yes. Create folders via Add Folder, then drag feeds into them.
@@ -153,7 +153,7 @@ Expected for new releases until Windows builds enough reputation for the file; s
 - Check your internet connection
 - Verify the polling interval in Settings
 - Try the Refresh button in the sidebar or top bar
-- Run Feeds Doctor from the sidebar or Settings → Maintenance
+- Open Feeds Doctor from the sidebar, the title-bar More menu, or Settings → Backup & Data → Storage & Diagnostics
 
 ### YouTube feeds fail with HTTP 404
 Google's backend servers for YouTube RSS feeds (`https://www.youtube.com/feeds/videos.xml`) experience a daily recurring maintenance window, typically between **05:00 and 08:00 UTC**.
@@ -181,7 +181,7 @@ Google's backend servers for YouTube RSS feeds (`https://www.youtube.com/feeds/v
 ### Hotkeys don't work
 - Check for conflicts with other applications
 - Verify hotkeys in Settings → Keyboard
-- Restart CyberFeeds after changing hotkeys
+- Changes apply immediately. If a hotkey does not fire, check for conflicts with other applications.
 
 ---
 
@@ -201,7 +201,7 @@ Open an issue on [GitHub Issues](https://github.com/CyberGems/CyberFeeds/issues)
 4. Describe your changes in the PR description
 
 ### How can I help with translations?
-UI strings are in `src/shared/translations.ts`. Submit a PR with your translation.
+UI strings live in `src/shared/locales/<language>.json` (English is the reference); `src/shared/translations.ts` only maps language codes to those catalogs. Submit one pull request per catalog.
 
 ### How can I donate?
 See the [Donate section](https://github.com/CyberGems/CyberFeeds#%EF%B8%8F-donate) on the main README.

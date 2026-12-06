@@ -50,7 +50,7 @@ La primera vez que CyberFeeds arranca con la biblioteca vacía, un breve asisten
 2. **Tema**: Oscuro, Escala de grises o Claro, aplicado en vivo mientras eliges
 3. **Primeras fuentes**: pega cualquier URL de feed, elige sugerencias (versiones de CyberFeeds, r/technology, TED, BBC News, GitHub Blog) o importa una copia OPML
 
-El asistente se puede omitir (Esc u Omitir) y no impone nada. Puedes reabrirlo cuando quieras desde **Configuración > General > Asistente de bienvenida**; esa vista previa aplica idioma y tema en vivo pero no añade fuentes.
+El asistente se puede omitir (Esc u Omitir) y no impone nada. Solo se ejecuta en el primer arranque con la biblioteca vacía; las compilaciones de producción no ofrecen un menú para volver a abrirlo, y la vista previa es solo de desarrollo.
 
 ---
 
@@ -59,7 +59,7 @@ El asistente se puede omitir (Esc u Omitir) y no impone nada. Puedes reabrirlo c
 ### Requisitos previos
 | Herramienta | Versión |
 |---|---|
-| **Node.js** | 18+ |
+| **Node.js** | 22.18 o superior |
 | **npm** | La más reciente |
 
 ### Preparación
@@ -127,12 +127,14 @@ CyberFeeds puede abrirse automáticamente al iniciar sesión:
 ### Ubicaciones predeterminadas
 | Dato | Ubicación |
 |---|---|
-| **Base de datos y configuración** | `%APPDATA%\CyberFeeds\cybersfeeds.db` |
-| **Archivos auxiliares de la base de datos** | `%APPDATA%\CyberFeeds\cybersfeeds.db-wal` y `%APPDATA%\CyberFeeds\cybersfeeds.db-shm` mientras la app está abierta |
+| **Base de datos y configuración** | `%APPDATA%\CyberFeeds\CyberFeeds.db` |
+| **Archivos auxiliares de la base de datos** | `%APPDATA%\CyberFeeds\CyberFeeds.db-wal` y `%APPDATA%\CyberFeeds\CyberFeeds.db-shm` mientras la app está abierta |
+
+Un `cybersfeeds.db` anterior se migra automáticamente al arrancar, junto con sus archivos WAL y SHM.
 
 La configuración, las suscripciones, los artículos y el historial de notificaciones se guardan en la base de datos SQLite. Las compilaciones de desarrollo usan `%APPDATA%\CyberFeeds-dev`.
 
-CyberFeeds se distribuye actualmente como instalador asistido para Windows. Los paquetes de versión no incluyen una compilación portable.
+Las versiones incluyen tanto el instalador NSIS asistido como un ejecutable portable (`CyberFeeds-{version}-portable.exe`).
 
 ---
 

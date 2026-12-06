@@ -15,7 +15,7 @@ CyberFeeds es un lector de feeds RSS/Atom gratuito y de código abierto para Win
 Sí. CyberFeeds es completamente gratuito y de código abierto bajo la licencia GPLv3. No hay funciones de pago, anuncios ni seguimiento. Puedes ayudar a que siga siendo gratuito [aquí](https://github.com/CyberGems/CyberFeeds#%EF%B8%8F-donate).
 
 ### ¿Qué plataformas son compatibles?
-CyberFeeds está hecho con Electron y apunta principalmente a Windows. Es posible compilar para macOS y Linux, pero el objetivo principal es Windows.
+CyberFeeds publica actualmente solo compilaciones para Windows x64. Los objetivos macOS y Linux existen en la configuración de empaquetado, pero no forman parte de CI ni de las versiones publicadas.
 
 ### ¿Funciona CyberFeeds sin conexión?
 Sí. CyberFeeds guarda todos los datos en local y permite leer artículos en caché sin conexión. La descarga de fuentes, la extracción del contenido completo, la traducción y la reproducción de YouTube sí necesitan internet.
@@ -36,15 +36,15 @@ Sí. Escribe `r/subreddit` o `u/nombredeusuario` en el diálogo Añadir fuente. 
 Sí. Pega la URL de un canal, lista de reproducción o vídeo de YouTube (por ejemplo, `youtube.com/@NombreCanal`) en el diálogo Añadir fuente. CyberFeeds la resuelve al feed RSS y permite reproducir los artículos de vídeo dentro del lector; no hacen falta extensiones del navegador ni buscar IDs de canal a mano. Consulta [Canales de YouTube](YouTube-es) para más detalles.
 
 ### ¿Puedo elegir si los vídeos de YouTube se abren en CyberFeeds o en mi navegador?
-Sí. En **Configuración → Preferencias de lectura**, activa o desactiva **Reproducir vídeos de YouTube en la app**. Si está activado, al pulsar el botón de reproducción sobre la miniatura el vídeo se reproduce dentro del visor de artículos (empezando en pausa para evitar sonidos repentinos). Si está desactivado, el vídeo se abre directamente en tu navegador web predeterminado.
+Sí. En **Configuración → General → Reproducir videos de YouTube en CyberFeeds**, activa o desactiva esa opción. Si está activado, al pulsar el botón de reproducción sobre la miniatura el vídeo se reproduce dentro del visor de artículos (empezando en pausa para evitar sonidos repentinos). Si está desactivado, el vídeo se abre directamente en tu navegador web predeterminado.
 
 ### ¿Cómo importo fuentes de otro lector?
 1. Exporta un archivo OPML desde tu lector anterior
-2. En CyberFeeds: Configuración → Datos → Importar OPML
+2. En CyberFeeds: Configuración → Respaldo y Datos → Importar OPML
 3. Se importan todas las fuentes y carpetas
 
 ### ¿Qué es el Doctor de fuentes?
-El Doctor de fuentes diagnostica problemas como URL rotas, redirecciones y errores SSL. Ábrelo desde la barra lateral o Configuración → Mantenimiento e inicia un análisis.
+El Doctor de fuentes diagnostica problemas como URL rotas, redirecciones y errores SSL. Ábrelo desde la barra lateral, el menú Más de la barra de título o Configuración → Respaldo y Datos → Almacenamiento y diagnóstico, e inicia un análisis.
 
 ### ¿Puedo organizar las fuentes en carpetas?
 Sí. Crea carpetas con Añadir carpeta y arrastra las fuentes a ellas.
@@ -153,7 +153,7 @@ Es normal en las versiones nuevas hasta que Windows les dé reputación suficien
 - Comprueba tu conexión a internet
 - Verifica el intervalo de sondeo en Configuración
 - Prueba el botón Actualizar de la barra lateral o superior
-- Ejecuta el Doctor de fuentes desde la barra lateral o Configuración → Mantenimiento
+- Abre el Doctor de fuentes desde la barra lateral, el menú Más de la barra de título o Configuración → Respaldo y Datos → Almacenamiento y diagnóstico
 
 ### Los feeds de YouTube fallan con HTTP 404
 Los servidores de Google para los feeds RSS de YouTube (`https://www.youtube.com/feeds/videos.xml`) tienen una ventana de mantenimiento diaria recurrente, normalmente entre las **05:00 y las 08:00 UTC**.
@@ -181,7 +181,7 @@ Los servidores de Google para los feeds RSS de YouTube (`https://www.youtube.com
 ### Los atajos no funcionan
 - Comprueba si hay conflictos con otras aplicaciones
 - Verifica los atajos en Configuración → Teclado
-- Reinicia CyberFeeds después de cambiar los atajos
+- Los cambios se aplican al instante. Si un atajo no responde, comprueba conflictos con otras aplicaciones.
 
 ---
 
@@ -201,7 +201,7 @@ Abre una incidencia en [GitHub Issues](https://github.com/CyberGems/CyberFeeds/i
 4. Describe tus cambios en la descripción de la solicitud
 
 ### ¿Cómo ayudo con las traducciones?
-Los textos de la interfaz están en `src/shared/translations.ts`. Envía una solicitud de cambios con tu traducción.
+Los textos están en `src/shared/locales/<language>.json` (el inglés es la referencia); `src/shared/translations.ts` solo asocia códigos de idioma con esos catálogos. Envía un pull request por catálogo.
 
 ### ¿Cómo puedo donar?
 Consulta la [sección Donar](https://github.com/CyberGems/CyberFeeds#%EF%B8%8F-donate) del README principal.

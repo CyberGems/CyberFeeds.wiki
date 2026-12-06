@@ -32,7 +32,7 @@ CyberFeeds automatically detects and resolves these YouTube URL formats:
 
 YouTube articles include a **Play video** control on the video thumbnail. You can watch the video inside CyberFeeds or open the original page in your default browser:
 
-- **Playback Preference**: In **Settings → Reading Preferences**, you can toggle **Play YouTube videos in-app**. When enabled, clicking the play button loads an embedded player directly inside the article viewer. When disabled, clicking the video opens it directly in your default external web browser.
+- **Playback Preference**: In **Settings → General → Auto-play YouTube videos in CyberFeeds**, you can toggle that option. When enabled, clicking the play button loads an embedded player directly inside the article viewer. When disabled, clicking the video opens it directly in your default external web browser.
 - **Initial Paused State**: Embedded video players always initialize in a paused state when opening an article, preventing unexpected background playback or sudden audio.
 - **Refined Play Overlay**: Video thumbnail cards feature an enlarged, accessible play button overlay for quick playback.
 - **Direct Watch Link**: Every YouTube article includes a **Watch on YouTube** action to open the original page at any time.

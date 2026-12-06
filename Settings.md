@@ -13,7 +13,7 @@ CyberFeeds provides extensive configuration options organized into dedicated cat
 |---|---|
 | **Language** | Interface language: English, Spanish, German, French, Italian or Portuguese (Brazil). Every language covers all keys and passes the automated checks |
 | **Personalization & Welcome** | Configure **Your name**, leave it empty for greeting-only mode, or use the default user title |
-| **Welcome wizard** | **Preview the welcome wizard** reopens the first-run tour; it applies language and theme live and adds no feeds |
+| **Welcome wizard** | Production shows the wizard only on first run with an empty library; the preview button is development-only |
 | **Show welcoming greetings** | Toggle the dynamic status ticker in the titlebar and welcome screen |
 | **Polling interval** | Frequency for checking new articles across feeds (default: 15 minutes) |
 | **Startup fetch delay** | Delay before the first fetch: immediately, 5, 10, 15 (default), 30 seconds, 1, 2 or 5 minutes |
@@ -50,7 +50,7 @@ CyberFeeds provides extensive configuration options organized into dedicated cat
 | Setting | Description |
 |---|---|
 | **Priority Topics (Highlights)** | Configure keywords to highlight priority articles with a star badge |
-| **Muted Topics (Rules)** | Automatically hide or mark as read articles matching specific keywords |
+| **Noise & Mute Rules** | Automatically hide or mark as read articles matching specific keywords |
 
 ---
 

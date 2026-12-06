@@ -50,7 +50,7 @@ The first time CyberFeeds starts with an empty library, a short welcome wizard g
 2. **Theme**: Dark, Grayscale, or Light, applied live as you pick
 3. **First feeds**: paste any feed URL, pick suggestions (CyberFeeds releases, r/technology, TED, BBC News, GitHub Blog), or import an OPML backup
 
-The wizard is skippable (Esc or Skip) and nothing is forced. You can reopen it anytime from **Settings > General > Welcome wizard**; that preview applies language and theme live but adds no feeds.
+The wizard is skippable (Esc or Skip) and nothing is forced. It runs only on first launch with an empty library; production builds have no menu entry to reopen it, and the preview button is development-only.
 
 ---
 
@@ -59,7 +59,7 @@ The wizard is skippable (Esc or Skip) and nothing is forced. You can reopen it a
 ### Prerequisites
 | Tool | Version |
 |---|---|
-| **Node.js** | 18+ |
+| **Node.js** | 22.18+ |
 | **npm** | Latest |
 
 ### Setup
@@ -127,12 +127,14 @@ CyberFeeds can launch automatically when you sign in:
 ### Default Locations
 | Data | Location |
 |---|---|
-| **Database and settings** | `%APPDATA%\CyberFeeds\cybersfeeds.db` |
-| **Database sidecar files** | `%APPDATA%\CyberFeeds\cybersfeeds.db-wal` and `%APPDATA%\CyberFeeds\cybersfeeds.db-shm` while the app is running |
+| **Database and settings** | `%APPDATA%\CyberFeeds\CyberFeeds.db` |
+| **Database sidecar files** | `%APPDATA%\CyberFeeds\CyberFeeds.db-wal` and `%APPDATA%\CyberFeeds\CyberFeeds.db-shm` while the app is running |
+
+An older `cybersfeeds.db` is migrated automatically on startup together with its WAL and SHM files.
 
 Settings, feed subscriptions, articles, and notification history are stored in the SQLite database. Development builds use `%APPDATA%\CyberFeeds-dev`.
 
-CyberFeeds currently ships as an assisted Windows installer. A portable build is not included in the release packages.
+Releases include both the assisted NSIS installer and a portable executable (`CyberFeeds-{version}-portable.exe`).
 
 ---
 

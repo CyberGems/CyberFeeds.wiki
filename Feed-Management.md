@@ -151,7 +151,7 @@ Feeds Doctor diagnoses feed issues:
 - Shows the latest error returned by a feed
 
 ### Using Feeds Doctor
-1. Open **Feeds Doctor** from the sidebar or Settings → Maintenance
+1. Open **Feeds Doctor** from the sidebar, the title-bar More menu, or Settings → Backup & Data → Storage & Diagnostics
 2. Click **Start scan** to test all subscribed feeds
 3. Results show any issues found
 4. Delete a feed directly from an error result if it is no longer wanted

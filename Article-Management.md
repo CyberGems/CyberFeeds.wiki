@@ -95,7 +95,7 @@ When scrolling down past the main article header:
 - Click anywhere on the header or top arrow icon to instantly scroll back to the top of the article
 
 ### YouTube Playback
-YouTube articles show their featured image with an enlarged play control. Depending on your preference in **Settings → Reading Preferences → Play YouTube videos in-app**:
+YouTube articles show their featured image with an enlarged play control. Depending on your preference in **Settings → General → Auto-play YouTube videos in CyberFeeds**:
 - **In-App Streaming**: Plays the video embedded directly inside the article viewer, cleanly initialized in a paused state to prevent unwanted audio.
 - **External Browser**: Opens the original video directly in your default web browser upon clicking play.
 - **Direct Link**: Use **Watch on YouTube** to open the video in your configured browser at any time.

@@ -95,7 +95,7 @@ Al desplazarte más allá de la cabecera principal del artículo:
 - Haz clic en cualquier punto de la cabecera o en la flecha superior para volver al principio del artículo al instante
 
 ### Reproducción de YouTube
-Los artículos de YouTube muestran su imagen destacada con un control de reproducción ampliado. Según tu preferencia en **Configuración → Preferencias de lectura → Reproducir vídeos de YouTube en la app**:
+Los artículos de YouTube muestran su imagen destacada con un control de reproducción ampliado. Según tu preferencia en **Configuración → General → Reproducir videos de YouTube en CyberFeeds**:
 - **Reproducción integrada**: el vídeo se reproduce incrustado en el visor, inicializado en pausa para evitar audio no deseado.
 - **Navegador externo**: al pulsar reproducir se abre el vídeo original en tu navegador predeterminado.
 - **Enlace directo**: usa **Ver en YouTube** para abrir el vídeo en el navegador configurado en cualquier momento.

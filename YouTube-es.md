@@ -32,7 +32,7 @@ CyberFeeds detecta y resuelve automáticamente estos formatos de URL de YouTube:
 
 Los artículos de YouTube incluyen un control **Reproducir vídeo** sobre la miniatura. Puedes ver el vídeo dentro de CyberFeeds o abrir la página original en tu navegador predeterminado:
 
-- **Preferencia de reproducción**: en **Configuración → Preferencias de lectura** puedes activar o desactivar **Reproducir vídeos de YouTube en la app**. Si está activado, al pulsar el botón de reproducción se carga un reproductor incrustado en el visor de artículos. Si está desactivado, el vídeo se abre directamente en tu navegador externo predeterminado.
+- **Preferencia de reproducción**: en **Configuración → General → Reproducir videos de YouTube en CyberFeeds** puedes activar o desactivar esa opción. Si está activado, al pulsar el botón de reproducción se carga un reproductor incrustado en el visor de artículos. Si está desactivado, el vídeo se abre directamente en tu navegador externo predeterminado.
 - **Estado inicial en pausa**: los reproductores incrustados siempre se inicializan en pausa al abrir un artículo, para evitar reproducción en segundo plano o audio repentino.
 - **Capa de reproducción mejorada**: las tarjetas de miniatura de vídeo muestran un botón de reproducción ampliado y accesible.
 - **Enlace directo**: todos los artículos de YouTube incluyen la acción **Ver en YouTube** para abrir la página original en cualquier momento.
