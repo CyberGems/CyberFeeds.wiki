@@ -35,6 +35,7 @@ CyberFeeds provides extensive configuration options organized into dedicated cat
 | Setting | Description |
 |---|---|
 | **Theme** | CyberFeeds (dark), Gray (monochrome), Light |
+| **Accent tint** | Accent colour for the dark and light themes; cyan by default, and Gray keeps its neutral palette |
 | **Layout** | 3-panel, 2-panel, 1-panel, horizontal-split |
 | **Show featured image** | Toggle article thumbnails in the article list |
 | **Interface scale** | Overall application zoom factor (accessible in Settings and Welcome screen) |
@@ -96,6 +97,11 @@ Backups, restore and OPML import/export are documented in [Backup](Backup).
 - Themes apply immediately across all panels and dialogs
 - Custom CSS variables per theme
 - Reader and notification cards follow the selected app theme
+
+### Accent Tints
+- Eight accents are available: cyan (default), pink, green, orange, violet, blue, red and mint.
+- The chosen tint repaints the dark and the light themes; Gray keeps its neutral palette.
+- Every tint is measured at 4.5:1 or better on each surface, so text stays readable.
 
 ---
 

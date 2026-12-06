@@ -27,8 +27,8 @@ Cada acción puede tener su propio atajo. Mostrar / Ocultar siempre usa el ámbi
 
 | Atajo | Acción |
 |---|---|
-| **Win+Arriba** | Maximiza o restaura la ventana de la aplicación (gesto de Windows) |
-| **Win+Abajo** | Minimiza la ventana de la aplicación (gesto de Windows) |
+| **Win+Arriba** | Maximiza la ventana de la aplicación (gesto de Windows) |
+| **Win+Abajo** | Restaura una ventana maximizada o minimiza una normal (gesto de Windows) |
 | **Alt+M** | Abre el menú Más de la barra de título |
 | **Alt+F4** | Cierra la app, incluso si la X está configurada para minimizar a la bandeja |
 

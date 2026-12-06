@@ -34,6 +34,7 @@ CyberFeeds ofrece numerosas opciones organizadas en categorías dentro del panel
 | Opción | Descripción |
 |---|---|
 | **Tema** | CyberFeeds (oscuro), Gris (monocromo), Claro |
+| **Tinte de acento** | Color de acento de los temas oscuro y claro; cian por defecto, y Gris mantiene su paleta neutra |
 | **Diseño** | 3 paneles, 2 paneles, 1 panel, división horizontal |
 | **Mostrar imagen destacada** | Muestra las miniaturas de los artículos en la lista |
 | **Escala de la interfaz** | Zoom general de la aplicación (disponible en Configuración y en la pantalla de bienvenida) |
@@ -95,6 +96,11 @@ Las copias, la restauración y la importación/exportación OPML están document
 - Los temas se aplican al instante en todos los paneles y diálogos
 - Variables CSS personalizadas por tema
 - El lector y las tarjetas de notificación siguen el tema elegido en la aplicación
+
+### Tintes de acento
+- Hay ocho acentos disponibles: cian (predeterminado), rosa, verde, naranja, violeta, azul, rojo y menta.
+- El tinte elegido repinta los temas oscuro y claro; Gris mantiene su paleta neutra.
+- Cada tinte se mide en 4.5:1 o mejor sobre cada superficie, para que el texto siga siendo legible.
 
 ---
 
