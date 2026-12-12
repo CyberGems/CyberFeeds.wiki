@@ -113,6 +113,10 @@ Use the search box at the top of the sidebar to filter feeds by title or URL whi
 - The smart feeds (All, Unread, Read) hide while searching, and a short message appears when nothing matches.
 - Clear the search with the ✕ button or Escape to restore the normal column.
 
+![Filtering the sidebar by feed search, with matching folders expanded](images/feed-search-en.png)
+
+*Searching the sidebar filters feeds by title or URL and expands the matching folders.*
+
 ### Editing Feeds
 Right-click a feed for options:
 | Action | Description |

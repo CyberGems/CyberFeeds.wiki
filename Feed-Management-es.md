@@ -113,6 +113,10 @@ Usa el cuadro de búsqueda de la parte superior de la barra lateral para filtrar
 - Las fuentes inteligentes (Todas, Sin leer, Leídas) se ocultan durante la búsqueda, y aparece un mensaje breve cuando nada coincide.
 - Limpia la búsqueda con el botón ✕ o con Escape para restaurar la columna normal.
 
+![Filtrando la barra lateral con la búsqueda de fuentes, con las carpetas coincidentes desplegadas](images/feed-search-es.png)
+
+*La búsqueda en la barra lateral filtra fuentes por título o URL y despliega las carpetas con coincidencias.*
+
 ### Editar fuentes
 Haz clic derecho en una fuente para ver las opciones:
 | Acción | Descripción |
