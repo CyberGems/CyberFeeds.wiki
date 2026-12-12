@@ -6,6 +6,16 @@ CyberFeeds provides extensive configuration options organized into dedicated cat
 
 ---
 
+## Searching Settings
+
+Use the search box at the top of the settings sidebar to find an option by its translated label.
+
+- Cards without matches hide while you type; press Enter or Shift+Enter to cycle through the matches in the current category.
+- When the match lives in another category, a shortcut chip appears in the sidebar to jump straight there.
+- With a category button focused, the ↑ and ↓ keys move between categories.
+
+---
+
 ## Settings Categories
 
 ### General

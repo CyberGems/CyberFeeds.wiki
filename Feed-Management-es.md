@@ -14,6 +14,8 @@ CyberFeeds admite suscripción universal con detección automática, integració
 3. Haz clic en **Vista previa** para ver los detalles antes de suscribirte
 4. Haz clic en **Suscribirse** para añadir la fuente
 
+Después de suscribirte, la nueva fuente queda seleccionada y a la vista en la barra lateral con desplazamiento automático. Si cayó en una carpeta colapsada, la carpeta se despliega para que la veas enseguida.
+
 ### Detección de feeds
 Si escribes la URL de un sitio web en lugar de la de un feed:
 - CyberFeeds detecta automáticamente los feeds RSS/Atom de la página
@@ -103,6 +105,13 @@ La barra lateral muestra:
 - Título de la fuente
 - Contador de no leídos
 - Agrupación por carpetas
+
+### Encontrar una fuente
+Usa el cuadro de búsqueda de la parte superior de la barra lateral para filtrar fuentes por título o URL mientras escribes.
+
+- Las carpetas con coincidencias se despliegan mientras la búsqueda está activa; tu estado guardado de pliegue no cambia.
+- Las fuentes inteligentes (Todas, Sin leer, Leídas) se ocultan durante la búsqueda, y aparece un mensaje breve cuando nada coincide.
+- Limpia la búsqueda con el botón ✕ o con Escape para restaurar la columna normal.
 
 ### Editar fuentes
 Haz clic derecho en una fuente para ver las opciones:

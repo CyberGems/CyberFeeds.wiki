@@ -14,6 +14,8 @@ CyberFeeds supports universal feed subscription with automatic discovery, Reddit
 3. Click **Preview** to see feed details before subscribing
 4. Click **Subscribe** to add the feed
 
+After subscribing, the new feed is selected and scrolled into view in the sidebar. If it landed in a collapsed folder, the folder expands so you can see it right away.
+
 ### Feed Discovery
 If you enter a website URL instead of a feed URL:
 - CyberFeeds automatically discovers RSS/Atom feeds on the page
@@ -103,6 +105,13 @@ The sidebar shows:
 - Feed title
 - Unread count badge
 - Folder grouping
+
+### Finding a Feed
+Use the search box at the top of the sidebar to filter feeds by title or URL while you type.
+
+- Folders with matches expand for as long as the search is active; your saved expand/collapse state does not change.
+- The smart feeds (All, Unread, Read) hide while searching, and a short message appears when nothing matches.
+- Clear the search with the ✕ button or Escape to restore the normal column.
 
 ### Editing Feeds
 Right-click a feed for options:

@@ -6,6 +6,16 @@ CyberFeeds ofrece numerosas opciones organizadas en categorías dentro del panel
 
 ---
 
+## Buscar en Configuración
+
+Usa el cuadro de búsqueda de la parte superior de la barra lateral de configuración para encontrar una opción por su etiqueta traducida.
+
+- Las tarjetas sin coincidencias se ocultan mientras escribes; pulsa Enter o Shift+Enter para recorrer las coincidencias de la categoría actual.
+- Cuando la coincidencia está en otra categoría, aparece un acceso directo en la barra lateral para saltar directamente allí.
+- Con un botón de categoría enfocado, las teclas ↑ y ↓ te mueven entre categorías.
+
+---
+
 ## Categorías de configuración
 
 ### General
