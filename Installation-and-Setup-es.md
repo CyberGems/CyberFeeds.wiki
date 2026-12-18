@@ -10,12 +10,13 @@ Esta guía explica cómo instalar CyberFeeds, compilarlo desde el código fuente
 
 | Requisito | Mínimo |
 |---|---|
-| **Sistema operativo** | Windows 10 (64 bits) o posterior |
+| **Sistema operativo** | Windows 10 de 64 bits o posterior |
 | **Arquitectura** | x64 |
-| **Runtime** | Ninguno (Electron incluye todas las dependencias) |
+| **Procesador** | Doble núcleo a 2 GHz o equivalente |
+| **Memoria** | 4 GB |
 | **Espacio en disco** | ~150 MB |
-| **RAM** | 4 GB |
-
+| **Entorno de ejecución** | Ninguno (Electron incluye todas las dependencias) |
+| **Privilegios** | Usuario estándar |
 ---
 
 ## Métodos de instalación

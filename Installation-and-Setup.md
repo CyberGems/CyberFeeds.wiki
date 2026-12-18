@@ -10,12 +10,13 @@ This guide covers installing CyberFeeds, building from source, and keeping it up
 
 | Requirement | Minimum |
 |---|---|
-| **OS** | Windows 10 (64-bit) or later |
+| **Operating system** | Windows 10 (64-bit) or later |
 | **Architecture** | x64 |
-| **Runtime** | None (Electron bundles all dependencies) |
+| **Processor** | Dual-core 2 GHz or equivalent |
+| **Memory** | 4 GB |
 | **Disk space** | ~150 MB |
-| **RAM** | 4 GB |
-
+| **Runtime** | None (Electron bundles all dependencies) |
+| **Privileges** | Standard user |
 ---
 
 ## Installation Methods
