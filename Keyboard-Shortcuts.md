@@ -8,6 +8,14 @@ Reference for the keyboard controls currently available in CyberFeeds.
 
 **Window shortcuts use one modifier plus a key.** Two-modifier combinations are reserved for hotkeys that work from any app, apart from the ones Windows has always used for that action: inside the window, the only one is **Ctrl+Shift+Tab**, the familiar way to step back through tabs. The global hotkeys on this page can use two modifiers because they keep working while CyberFeeds is in the background.
 
+## Keyboard shortcuts sheet
+
+The shortcuts sheet lists every shortcut available in CyberFeeds by group, including the configurable hotkeys with their current keys. Open it with **Ctrl+/**, from **Help → Keyboard shortcuts** in the title-bar More menu, or from the tray **Help → Keyboard shortcuts** entry.
+
+The sheet supports search, filters entries as you type, and clears the query before closing with **Escape**. Close it with **Escape**, its close button, or a click outside.
+
+---
+
 ## Global Hotkeys
 
 These can work while CyberFeeds is minimized or another application is active. They are configured in **Settings → Keyboard**.
@@ -27,6 +35,7 @@ Each action can be assigned a shortcut. Show / Hide always uses **Global** scope
 
 | Shortcut | Action |
 |---|---|
+| **Ctrl+/** | Open the keyboard shortcuts sheet |
 | **Win+Up** | Maximize the application window (Windows gesture) |
 | **Win+Down** | Restore a maximized window, or minimize a normal one (Windows gesture) |
 | **Alt+M** | Open the title-bar More menu |
