@@ -14,6 +14,8 @@ La hoja de atajos enumera por grupos todos los atajos disponibles en CyberFeeds,
 
 La hoja admite búsqueda, filtra las entradas mientras escribes y limpia la consulta antes de cerrarse con **Escape**. Ciérrala con **Escape**, su botón de cierre o un clic fuera.
 
+![Hoja de atajos de teclado con grupos de atajos, atajos configurables y buscador](images/wiki-shortcuts-modal-es.png)
+
 ---
 
 ## Atajos globales
