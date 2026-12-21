@@ -43,7 +43,7 @@ Para continuar:
 
 ---
 
-## Primer inicio
+## Primer arranque
 
 La primera vez que CyberFeeds arranca con la biblioteca vacía, un breve asistente de bienvenida te guía por:
 

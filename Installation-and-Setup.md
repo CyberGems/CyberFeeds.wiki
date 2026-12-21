@@ -43,7 +43,7 @@ To continue:
 
 ---
 
-## First Launch
+## First run
 
 The first time CyberFeeds starts with an empty library, a short welcome wizard guides you through:
 
