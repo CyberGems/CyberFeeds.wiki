@@ -23,7 +23,7 @@ Usa el cuadro de búsqueda de la parte superior de la barra lateral de configura
 |---|---|
 | **Idioma** | Idioma de la interfaz: inglés, español, alemán, francés, italiano o portugués (Brasil). Todos los idiomas cubren todas las claves y pasan las comprobaciones automáticas |
 | **Personalización y bienvenida** | Configura **Tu nombre**, déjalo vacío para saludos genéricos o usa el título de usuario por defecto |
-| **Asistente de bienvenida** | En producción solo aparece en el primer arranque con la biblioteca vacía; la vista previa es solo de desarrollo |
+| **Configuración rápida** | En producción solo aparece en el primer arranque con la biblioteca vacía; la vista previa es solo de desarrollo |
 | **Mostrar saludos de bienvenida** | Activa el ticker dinámico en la barra de título y la pantalla de bienvenida |
 | **Comprobar artículos nuevos cada** | Frecuencia de comprobación de artículos nuevos en las fuentes (por defecto: 15 minutos) |
 | **Buscar artículos al iniciar con retraso** | Espera antes de la primera descarga: inmediata, 5, 10, 15 (predeterminado), 30 segundos, 1, 2 o 5 minutos |

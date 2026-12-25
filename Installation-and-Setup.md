@@ -45,7 +45,7 @@ To continue:
 
 ## First run
 
-The first time CyberFeeds starts with an empty library, a short welcome wizard guides you through:
+The first time CyberFeeds starts with an empty library, a short quick setup guides you through:
 
 1. **Language**: pick English, Spanish, German, French, Italian or Portuguese (Brazil)
 2. **Theme**: Dark, Grayscale, or Light, applied live as you pick

@@ -45,7 +45,7 @@ Para continuar:
 
 ## Primer arranque
 
-La primera vez que CyberFeeds arranca con la biblioteca vacía, un breve asistente de bienvenida te guía por:
+La primera vez que CyberFeeds arranca con la biblioteca vacía, una breve configuración rápida te guía por:
 
 1. **Idioma**: elige entre inglés, español, alemán, francés, italiano o portugués (Brasil)
 2. **Tema**: Oscuro, Escala de grises o Claro, aplicado en vivo mientras eliges
